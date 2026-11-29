@@ -132,6 +132,11 @@ public class GestorVentas {
         }
         return ((Snack) p).getAlergenos();
     }
+    
+    //Calcula puntos de fidelidad que da una venta
+    private int puntosDe(Venta venta) {
+    	return (int) Math.floor(venta.calcularTotal()*PORCENTAJE_PUNTOS);
+    }
 
     // Propina sugerida, sin puntos
     public Venta comprar(Usuario comprador, Map<Integer, Integer> pedido) throws Exception {
@@ -224,7 +229,7 @@ public class GestorVentas {
                 ((Articulo) p).descontarInventario(linea.getValue());
             }
         }
-        comprador.acreditaPuntos((int) Math.floor(venta.calcularTotal() * PORCENTAJE_PUNTOS));
+        comprador.acreditaPuntos(puntosDe(venta));
         ventas.add(venta);
 
         repositorio.guardarProductos(productos.values());
@@ -242,7 +247,15 @@ public class GestorVentas {
         if (venta.getPuntosRedimidos() > 0 || venta.getComprador().getPorcentajeDescuento() > 0) {
             throw new Exception("El bono no es acumulable con otros descuentos (puntos o codigo de empleado)");
         }
+        int puntosAntes = puntosDe(venta);
         venta.setPorcentajeBono(bono.getPorcentaje());
+        int puntosDespues = puntosDe(venta);
+        Usuario comprador = venta.getComprador();
+        int ajuste = Math.min(puntosAntes - puntosDespues, comprador.getPuntosFidelidad());
+        if (ajuste>0) {
+        	comprador.redimirPuntos(ajuste);
+        }
+        
         bono.marcarUsado();
         repositorio.guardarVentas(ventas);
         repositorio.guardarUsuarios(usuarios.values());

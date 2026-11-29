@@ -71,6 +71,16 @@ public class BonoDescuentoTest {
 		assertEquals(antes*0.80, venta.calcularTotal(),0.001,"El total deberia bajar un 20% por el bono");
 		assertTrue(bono.isUsado(),"El bono deberia quedar usado");
 	}
+	@Test
+	public void hu_soc07_ca2_testRedimirBonoAjustaPuntosDeFidelidad() throws Exception {
+		Bono bono = new Bono(0.10);
+		club.getGestorUsuarios().otorgarBono(ana, bono);
+		Venta venta = comprarRaqueta();
+		assertEquals(2380, ana.getPuntosFidelidad(), "Antes del bono se acreditan sobre 119.000");
+		club.getGestorVentas().redimirBono(ana, bono, venta);
+		assertEquals(107100, venta.calcularTotal(), 0.001, "El total deberia bajar un 10%");
+		assertEquals(2142, ana.getPuntosFidelidad(), "Los puntos deberian ser el 2% de 107.100");
+	}
 	//Una compra no admite acumular dos bonos
 		@Test
 		public void hu_soc07_ca3_testRedimirBonoNoAcumulable() throws Exception {
