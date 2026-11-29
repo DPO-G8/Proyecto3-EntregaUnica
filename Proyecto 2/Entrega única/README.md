@@ -1,8 +1,8 @@
-#Club Deportivo Séneca - Proyecto 2
+# Club Deportivo Séneca - Proyecto 2
 
 Aplicación de consola en Java para administrar el club: socios, tienda, cafetería, reservas, equipos, competencias y torneos internos. 
 
-##Como ejecutarlo
+## Como ejecutarlo
 
 Para cada tipo de usuario existe una propia consola. Cada una es una clase "main" en el paquete "consola":
 
@@ -14,7 +14,7 @@ En Eclipse se tiene que hacer clic derecho sobre la respectiva clase -> Run As -
 
 Cada consola pedira el login y contraseña con 3 intentos. Si entra con un usuario que no corresponde a esa determinada consola, esta le indicará que consola debe usar. 
 
-##Usuarios de prueba existentes
+## Usuarios de prueba existentes
 
 | Login | Contraseña | Tipo | Consola |
 |---|---|---|---|
@@ -30,6 +30,6 @@ Cada consola pedira el login y contraseña con 3 intentos. Si entra con un usuar
 -"datos/" es la carpeta donde se carga y guarda toda la información del programa.
 -"datos_prueba/" contiene un conjunto de datos de prueba que sirven para probar el funcionamiento del programa. 
 
-##Pruebas
+## Pruebas
 
 Las pruebas implementadas para JUnit estan en la carpeta "test/pruebas". Para correr estas mismas es necesario hacer clic derecho sobre la carpeta->run as -> JUnitTest.Cada prueba tiene en su nombre la historia que cumple y el caso de aceptación de la misma. Las pruebas se apoyan de carpetas temporales para evitar modificar los datos del programa.  
