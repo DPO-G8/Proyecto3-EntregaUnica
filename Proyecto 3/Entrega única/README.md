@@ -1,4 +1,4 @@
-# Club Deportivo Séneca - Proyecto 2
+# Club Deportivo Séneca - Proyecto 3
 
 Aplicación de consola en Java para administrar el club: socios, tienda, cafetería, reservas, equipos, competencias y torneos internos. 
 
