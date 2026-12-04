@@ -63,5 +63,31 @@
     "institucionRival": "Los Tigres",
     "marcador": "",
     "competencia": "Torneo de los Cerros"
+  },
+  {
+    "fecha": "2026-12-02",
+    "alineados": [],
+    "estadisticas": [],
+    "tipo": "PRACTICA",
+    "modalidad": "Sencillos",
+    "disciplina": "Padel",
+    "jugadores": [
+      "ana"
+    ],
+    "marcador": "",
+    "rival": "entrenador1"
+  },
+  {
+    "fecha": "2026-12-03",
+    "alineados": [],
+    "estadisticas": [],
+    "tipo": "PRACTICA",
+    "modalidad": "Sencillos",
+    "disciplina": "Padel",
+    "jugadores": [
+      "cami"
+    ],
+    "marcador": "",
+    "rival": "entrenador1"
   }
 ]

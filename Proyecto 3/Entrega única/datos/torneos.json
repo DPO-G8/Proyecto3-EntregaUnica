@@ -1,0 +1,30 @@
+[
+  {
+    "fecha": "2027-03-15",
+    "tarifa": 0,
+    "tipo": "RECREATIVO",
+    "estado": "ABIERTO",
+    "deporte": "Padel",
+    "modalidad": "SENCILLOS",
+    "categoriaONivel": "Principiante",
+    "encuentros": [],
+    "id": 1,
+    "cupos": 4,
+    "clase": "INDIVIDUAL",
+    "participantes": []
+  },
+  {
+    "fecha": "2027-03-22",
+    "tarifa": 20000,
+    "tipo": "COMPETITIVO",
+    "estado": "ABIERTO",
+    "deporte": "Padel",
+    "modalidad": "SENCILLOS",
+    "categoriaONivel": "Intermedio",
+    "encuentros": [],
+    "id": 2,
+    "cupos": 4,
+    "clase": "INDIVIDUAL",
+    "participantes": []
+  }
+]
