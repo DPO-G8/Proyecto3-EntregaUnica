@@ -21,7 +21,9 @@ import logica.usuarios.Usuario;
 import logica.usuarios.Administrador;
 import logica.usuarios.Socio;
 import logica.usuarios.Empleado;
+import logica.usuarios.Entrenador;
 import persistencia.RepositorioJSON;
+
 
 public class VentanaLogin extends JFrame{
 	private static final long serialVersionUID = 1L;
@@ -94,8 +96,10 @@ public class VentanaLogin extends JFrame{
 			new VentanaAdministrador(club,(Administrador) usuario).setVisible(true);
 		}else if (usuario instanceof Socio){
 			new VentanaSocio(club,(Socio) usuario).setVisible(true);
+		}else if (usuario instanceof Entrenador){
+			new VentanaEntrenador(club,(Entrenador) usuario).setVisible(true);
 		}else if (usuario instanceof Empleado){
-			new VentanaEmpleado(club,(Empleado) usuario).setVisible(true);	
+			new VentanaEmpleado(club,(Empleado) usuario).setVisible(true);
 		}
 	}
 	public static void main(String[] args) {
