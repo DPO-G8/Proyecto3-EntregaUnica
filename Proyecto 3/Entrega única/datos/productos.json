@@ -20,22 +20,65 @@
     "tipo": "BEBIDA",
     "caliente": false,
     "id": 3,
-    "nombre": "Limonada"
+    "nombre": "Gatorade"
+  },
+  {
+    "precio": 7000,
+    "tipo": "BEBIDA",
+    "caliente": false,
+    "id": 4,
+    "nombre": "Electrolit"
+  },
+  {
+    "precio": 2500,
+    "tipo": "BEBIDA",
+    "caliente": false,
+    "id": 5,
+    "nombre": "Agua"
+  },
+  {
+    "precio": 3500,
+    "tipo": "BEBIDA",
+    "caliente": false,
+    "id": 6,
+    "nombre": "Bonyurt"
   },
   {
     "precio": 3000,
     "tipo": "SNACK",
-    "alergenos": ["mani"],
-    "id": 4,
-    "nombre": "Barra de mani"
+    "alergenos": [
+      "lacteos",
+      "huevo"
+    ],
+    "id": 7,
+    "nombre": "Pan de bono"
   },
   {
-    "precio": 60000,
+    "precio": 5000,
+    "tipo": "SNACK",
+    "alergenos": [
+      "gluten",
+      "lacteos"
+    ],
+    "id": 8,
+    "nombre": "Pastel de Pollo"
+  },
+  {
+    "precio": 40000,
     "tipo": "ARTICULO",
     "ubicacion": "Estante B",
-    "categoria": "Balones",
-    "id": 5,
-    "nombre": "Balon",
-    "cantidadDisponible": 10
+    "categoria": "Accesorios",
+    "id": 9,
+    "nombre": "Gorra",
+    "cantidadDisponible": 7
+  },
+  {
+    "precio": 15000,
+    "tipo": "ARTICULO",
+    "ubicacion": "Estante C",
+    "categoria": "Ropa deportiva",
+    "id": 10,
+    "nombre": "Medias",
+    "cantidadDisponible": 20
   }
 ]
