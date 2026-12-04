@@ -7,6 +7,13 @@
     "solicitudes": []
   },
   {
+    "horaFin": "10:15",
+    "empleado": "entrenador1",
+    "dia": "Viernes",
+    "horaInicio": "09:00",
+    "solicitudes": []
+  },
+  {
     "horaFin": "12:00",
     "empleado": "entrenador2",
     "dia": "Lunes",
