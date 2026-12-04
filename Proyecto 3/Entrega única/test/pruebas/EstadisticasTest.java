@@ -28,6 +28,7 @@ import logica.deportes.EstadisticaFutbol;
 import logica.deportes.EstadisticaVoleibol;
 import logica.deportes.Instalacion;
 import logica.deportes.PartidoCompetencia;
+import logica.deportes.PartidoPractica;
 import logica.deportes.Resultado;
 import logica.deportes.SesionEntrenamiento;
 import logica.tienda.Articulo;
@@ -105,7 +106,7 @@ public class EstadisticasTest {
 		jugarPartido("Millos", hoy, 0, 2);
 		club.getGestorCompetencias().programarPartido(entrenador, "Millos", "Liga", hoy, "Javeriana", "Cancha 2",
 				"Grupos");
-		Map<Resultado, Integer> resultados = estadisticas.resultadosEquipo(entrenador, "Millos", null, null);
+		Map<Resultado, Integer> resultados = estadisticas.resultadosEquipo(entrenador, "Millos", null, null, null);
 		assertEquals(2, resultados.get(Resultado.GANADO));
 		assertEquals(1, resultados.get(Resultado.EMPATADO));
 		assertEquals(1, resultados.get(Resultado.PERDIDO));
@@ -116,7 +117,7 @@ public class EstadisticasTest {
 		LocalDate hoy = LocalDate.now();
 		jugarPartido("Millos", hoy.minusMonths(2), 0, 3);
 		jugarPartido("Millos", hoy, 2, 0);
-		Map<Resultado, Integer> resultados = estadisticas.resultadosEquipo(entrenador, "Millos",
+		Map<Resultado, Integer> resultados = estadisticas.resultadosEquipo(entrenador, "Millos", null,
 				hoy.minusDays(7), hoy);
 		assertEquals(1, resultados.get(Resultado.GANADO));
 		assertEquals(0, resultados.get(Resultado.PERDIDO));
@@ -130,7 +131,7 @@ public class EstadisticasTest {
 		club.getGestorCompetencias().convocar(entrenador, p2, logins("ana", "beto"));
 		club.getGestorCompetencias().registrarEstadistica(entrenador, p1, new EstadisticaFutbol(ana, p1, 2, 0, 0, 0));
 		club.getGestorCompetencias().registrarEstadistica(entrenador, p2, new EstadisticaFutbol(ana, p2, 1, 0, 0, 0));
-		Map<String, Integer> goles = estadisticas.estadisticaPorJugador(entrenador, "Millos", null, null);
+		Map<String, Integer> goles = estadisticas.estadisticaPorJugador(entrenador, "Millos", null, null, null, null);
 		assertEquals(3, goles.get("ana"));
 		assertEquals(0, goles.get("beto"));
 	}
@@ -145,8 +146,8 @@ public class EstadisticasTest {
 				new EstadisticaFutbol(ana, millos, 1, 0, 0, 0));
 		club.getGestorCompetencias().registrarEstadistica(entrenador, tiburones,
 				new EstadisticaBaloncesto(ana, tiburones, 20, 5));
-		assertEquals(1, estadisticas.estadisticaPorJugador(entrenador, "Millos", null, null).get("ana"));
-		assertEquals(20, estadisticas.estadisticaPorJugador(entrenador, "Tiburones", null, null).get("ana"));
+		assertEquals(1, estadisticas.estadisticaPorJugador(entrenador, "Millos", null, null, null, null).get("ana"));
+		assertEquals(20, estadisticas.estadisticaPorJugador(entrenador, "Tiburones", null, null, null, null).get("ana"));
 	}
 
 	@Test
@@ -164,11 +165,11 @@ public class EstadisticasTest {
 		club.getGestorCompetencias().convocar(entrenador, partido, logins("beto"));
 		club.getGestorCompetencias().registrarEstadistica(entrenador, partido,
 				new EstadisticaVoleibol(beto, partido, 15, 2, 4));
-		assertEquals(15, estadisticas.estadisticaPorJugador(entrenador, "Halcones", null, null).get("beto"));
+		assertEquals(15, estadisticas.estadisticaPorJugador(entrenador, "Halcones", null, null, null, null).get("beto"));
 		Club recargado = new Club(new RepositorioJSON(carpeta.toString()));
 		Entrenador entrenadorRecargado = (Entrenador) recargado.getGestorUsuarios().getUsuarios().get("entrenador1");
 		assertEquals(15, recargado.getGestorEstadisticas()
-				.estadisticaPorJugador(entrenadorRecargado, "Halcones", null, null).get("beto"));
+				.estadisticaPorJugador(entrenadorRecargado, "Halcones", null, null, null, null).get("beto"));
 	}
 
 	@Test
@@ -187,11 +188,101 @@ public class EstadisticasTest {
 		club.getGestorEntrenamientos().registrarAsistencia(entrenador, s1, "beto", "FALTO", 1, "");
 		club.getGestorEntrenamientos().registrarAsistencia(entrenador, s2, "ana", "LLEGO_TARDE", 3, "");
 		club.getGestorEntrenamientos().registrarAsistencia(entrenador, s3, "beto", "ASISTIO", 5, "");
-		Map<LocalDate, Integer> semanas = estadisticas.asistenciaPorSemana(entrenador, "Millos", null, null);
+		Map<LocalDate, Integer> semanas = estadisticas.asistenciaPorSemana(entrenador, "Millos", null, null, null);
 		assertEquals(2, semanas.size());
 		assertEquals(2, semanas.get(lunes));
 		assertEquals(1, semanas.get(lunes.plusWeeks(1)));
-		assertEquals(1, estadisticas.asistenciaPorSemana(entrenador, "Millos", lunes.plusWeeks(1), null).size());
+		assertEquals(1, estadisticas.asistenciaPorSemana(entrenador, "Millos", null, lunes.plusWeeks(1), null).size());
+		Map<LocalDate, Integer> deBeto = estadisticas.asistenciaPorSemana(entrenador, "Millos", "beto", null, null);
+		assertEquals(0, deBeto.get(lunes));
+		assertEquals(1, deBeto.get(lunes.plusWeeks(1)));
+	}
+
+	@Test
+	public void testResultadosJugadorEnPartidosDePractica() throws Exception {
+		inscribirEnPadel();
+		PartidoPractica gana = club.getGestorCompetencias().crearPartidoPractica(ana, "Padel", "Sencillos",
+				LocalDate.now(), logins("carla"));
+		club.getGestorCompetencias().registrarResultadoPractica(ana, gana, 6, 3);
+		PartidoPractica pierde = club.getGestorCompetencias().crearPartidoPractica(carla, "Padel", "Sencillos",
+				LocalDate.now(), logins("ana"));
+		club.getGestorCompetencias().registrarResultadoPractica(carla, pierde, 6, 2);
+		Map<Resultado, Integer> resultados = estadisticas.resultadosJugador(ana, "ana", null, null, null);
+		assertEquals(1, resultados.get(Resultado.GANADO));
+		assertEquals(1, resultados.get(Resultado.PERDIDO));
+		assertEquals(0, resultados.get(Resultado.EMPATADO));
+		assertEquals(1, estadisticas.resultadosJugador(admin, "carla", null, null, null).get(Resultado.GANADO));
+	}
+
+	@Test
+	public void testResultadosJugadorEnDoblesLadoB() throws Exception {
+		inscribirEnPadel();
+		club.getGestorUsuarios().registrarSocio("dani", "1004", 23);
+		club.getGestorReservas().inscribirEnDisciplina(beto, "Padel", "Principiante");
+		club.getGestorReservas().inscribirEnDisciplina(club.getGestorUsuarios().buscarSocio("dani"), "Padel",
+				"Principiante");
+		PartidoPractica dobles = club.getGestorCompetencias().crearPartidoPractica(ana, "Padel", "Dobles",
+				LocalDate.now(), logins("beto", "carla", "dani"));
+		club.getGestorCompetencias().registrarResultadoPractica(ana, dobles, 3, 6);
+		assertEquals(1, estadisticas.resultadosJugador(admin, "carla", null, null, null).get(Resultado.GANADO));
+		assertEquals(1, estadisticas.resultadosJugador(admin, "dani", null, null, null).get(Resultado.GANADO));
+		assertEquals(1, estadisticas.resultadosJugador(admin, "ana", null, null, null).get(Resultado.PERDIDO));
+	}
+
+	@Test
+	public void testResultadosJugadorPorDisciplina() throws Exception {
+		inscribirEnPadel();
+		DisciplinaIndividual tenis = new DisciplinaIndividual("Tenis", 2);
+		tenis.agregarInstalacion(new Instalacion(2, "Cancha Tenis 1", 4, false, "Tenis"));
+		club.getGestorReservas().agregarDisciplina(tenis);
+		club.getGestorReservas().inscribirEnDisciplina(ana, "Tenis", "Principiante");
+		club.getGestorReservas().inscribirEnDisciplina(carla, "Tenis", "Intermedio");
+		PartidoPractica padel = club.getGestorCompetencias().crearPartidoPractica(ana, "Padel", "Sencillos",
+				LocalDate.now(), logins("carla"));
+		club.getGestorCompetencias().registrarResultadoPractica(ana, padel, 6, 1);
+		PartidoPractica enTenis = club.getGestorCompetencias().crearPartidoPractica(ana, "Tenis", "Sencillos",
+				LocalDate.now(), logins("carla"));
+		club.getGestorCompetencias().registrarResultadoPractica(ana, enTenis, 2, 6);
+		Map<Resultado, Integer> soloPadel = estadisticas.resultadosJugador(ana, "ana", "Padel", null, null);
+		assertEquals(1, soloPadel.get(Resultado.GANADO));
+		assertEquals(0, soloPadel.get(Resultado.PERDIDO));
+	}
+
+	@Test
+	public void testResultadosJugadorSoloElMismoOAdmin() {
+		Exception e = assertThrows(Exception.class, () -> estadisticas.resultadosJugador(beto, "ana", null, null, null));
+		assertTrue(e.getMessage().contains("administrador"));
+	}
+
+	@Test
+	public void testFiltroDeCompetencia() throws Exception {
+		DeporteConjunto futbol = club.getGestorEquipos().buscarDeporte("Futbol");
+		club.getGestorCompetencias().agregarCompetencia(
+				new Competencia("Copa Futbol", "Universidades", "2026", "Mayores", "Liga", 1, futbol));
+		club.getGestorCompetencias().inscribirEquipo(entrenador, "Millos", "Copa Futbol", logins("ana"));
+		PartidoCompetencia liga = jugarPartido("Millos", LocalDate.now(), 2, 0);
+		PartidoCompetencia copa = club.getGestorCompetencias().programarPartido(entrenador, "Millos", "Copa Futbol",
+				LocalDate.now(), "Javeriana", "Cancha 2", "Final");
+		club.getGestorCompetencias().registrarResultado(entrenador, copa, 0, 1);
+		club.getGestorCompetencias().convocar(entrenador, liga, logins("ana"));
+		club.getGestorCompetencias().convocar(entrenador, copa, logins("ana"));
+		club.getGestorCompetencias().registrarEstadistica(entrenador, liga, new EstadisticaFutbol(ana, liga, 2, 0, 0, 0));
+		club.getGestorCompetencias().registrarEstadistica(entrenador, copa, new EstadisticaFutbol(ana, copa, 5, 0, 0, 0));
+		Map<Resultado, Integer> soloLiga = estadisticas.resultadosEquipo(entrenador, "Millos", "Liga", null, null);
+		assertEquals(1, soloLiga.get(Resultado.GANADO));
+		assertEquals(0, soloLiga.get(Resultado.PERDIDO));
+		assertEquals(2, estadisticas.estadisticaPorJugador(entrenador, "Millos", "Liga", null, null, null).get("ana"));
+		assertEquals(7, estadisticas.estadisticaPorJugador(entrenador, "Millos", null, null, null, null).get("ana"));
+	}
+
+	@Test
+	public void testFiltroDeJugadorEnBarras() throws Exception {
+		Map<String, Integer> soloAna = estadisticas.estadisticaPorJugador(entrenador, "Millos", null, "ana", null, null);
+		assertEquals(1, soloAna.size());
+		assertTrue(soloAna.containsKey("ana"));
+		Exception e = assertThrows(Exception.class,
+				() -> estadisticas.estadisticaPorJugador(entrenador, "Millos", null, "carla", null, null));
+		assertTrue(e.getMessage().contains("no pertenece"));
 	}
 
 	@Test
@@ -212,8 +303,8 @@ public class EstadisticasTest {
 	@Test
 	public void testJugadorVeGraficasYSocioAjenoNo() throws Exception {
 		jugarPartido("Millos", LocalDate.now(), 1, 0);
-		assertEquals(1, estadisticas.resultadosEquipo(beto, "Millos", null, null).get(Resultado.GANADO));
-		Exception e = assertThrows(Exception.class, () -> estadisticas.resultadosEquipo(carla, "Millos", null, null));
+		assertEquals(1, estadisticas.resultadosEquipo(beto, "Millos", null, null, null).get(Resultado.GANADO));
+		Exception e = assertThrows(Exception.class, () -> estadisticas.resultadosEquipo(carla, "Millos", null, null, null));
 		assertTrue(e.getMessage().contains("entrenador"));
 	}
 
@@ -221,7 +312,7 @@ public class EstadisticasTest {
 	public void testPeriodoInvalido() {
 		LocalDate hoy = LocalDate.now();
 		Exception e = assertThrows(Exception.class,
-				() -> estadisticas.asistenciaPorSemana(entrenador, "Millos", hoy, hoy.minusDays(1)));
+				() -> estadisticas.asistenciaPorSemana(entrenador, "Millos", null, hoy, hoy.minusDays(1)));
 		assertTrue(e.getMessage().contains("periodo"));
 	}
 
@@ -237,6 +328,14 @@ public class EstadisticasTest {
 	public void testVentasSoloAdministrador() {
 		assertThrows(Exception.class,
 				() -> estadisticas.ventasPorDia(entrenador, "TIENDA", LocalDate.now(), LocalDate.now()));
+	}
+
+	private void inscribirEnPadel() throws Exception {
+		DisciplinaIndividual padel = new DisciplinaIndividual("Padel", 2);
+		padel.agregarInstalacion(new Instalacion(1, "Cancha Padel 1", 4, false, "Padel"));
+		club.getGestorReservas().agregarDisciplina(padel);
+		club.getGestorReservas().inscribirEnDisciplina(ana, "Padel", "Principiante");
+		club.getGestorReservas().inscribirEnDisciplina(carla, "Padel", "Intermedio");
 	}
 
 	private ArrayList<String> logins(String... nombres) {

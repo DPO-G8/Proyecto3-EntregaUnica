@@ -42,6 +42,25 @@ public class PartidoPractica extends Partido {
         return this.jugadores;
     }
 
+    @Override
+    public boolean esDeLaDisciplina(DisciplinaIndividual disciplina) {
+        return this.disciplina == disciplina;
+    }
+
+    @Override
+    public Resultado resultadoPara(Socio socio) {
+        if (!tieneMarcador()) {
+            return null;
+        }
+        if (getLadoA().contains(socio)) {
+            return Resultado.de(getMarcadorA(), getMarcadorB());
+        }
+        if (getLadoB().contains(socio)) {
+            return Resultado.de(getMarcadorB(), getMarcadorA());
+        }
+        return null;
+    }
+
     public List<Socio> getLadoA() {
         int tamano = Math.min(tamanoLado(), this.jugadores.size());
         return new ArrayList<Socio>(this.jugadores.subList(0, tamano));

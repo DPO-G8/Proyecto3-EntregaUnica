@@ -39,6 +39,14 @@ public class GestorUsuarios {
         return socio;
     }
 
+    public Socio buscarSocio(String login) throws Exception {
+        Usuario usuario = usuarios.get(login);
+        if (!(usuario instanceof Socio)) {
+            throw new Exception("No existe un socio con login '" + login + "'");
+        }
+        return (Socio) usuario;
+    }
+
     // Dato inicial
     public void agregarUsuario(Usuario usuario) throws Exception {
         if (usuarios.containsKey(usuario.getLogin())) {

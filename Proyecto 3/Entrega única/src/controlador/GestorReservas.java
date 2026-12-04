@@ -107,15 +107,7 @@ public class GestorReservas {
                 && !Texto.iguales(nivel, "Avanzado")) {
             throw new Exception("Nivel invalido: " + nivel + " (Principiante, Intermedio o Avanzado)");
         }
-        DisciplinaIndividual disciplina = null;
-        for (DisciplinaIndividual d : disciplinas) {
-            if (Texto.iguales(d.getNombre(), nombreDisciplina)) {
-                disciplina = d;
-            }
-        }
-        if (disciplina == null) {
-            throw new Exception("No existe la disciplina '" + nombreDisciplina + "'");
-        }
+        DisciplinaIndividual disciplina = buscarDisciplina(nombreDisciplina);
         for (InscripcionDisciplina i : disciplina.getInscripciones()) {
             if (i.getSocio() == quien) {
                 throw new Exception("Ya esta inscrito en " + disciplina.getNombre());
@@ -129,6 +121,15 @@ public class GestorReservas {
     public void agregarDisciplina(DisciplinaIndividual disciplina) throws Exception {
         disciplinas.add(disciplina);
         repositorio.guardarDisciplinas(disciplinas);
+    }
+
+    public DisciplinaIndividual buscarDisciplina(String nombre) throws Exception {
+        for (DisciplinaIndividual d : disciplinas) {
+            if (Texto.iguales(d.getNombre(), nombre)) {
+                return d;
+            }
+        }
+        throw new Exception("No existe la disciplina '" + nombre + "'");
     }
 
     // Busca una instalacion por id

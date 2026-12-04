@@ -47,6 +47,18 @@ public abstract class Partido {
         return false;
     }
 
+    public boolean esDeLaCompetencia(Competencia competencia) {
+        return false;
+    }
+
+    public boolean esDeLaDisciplina(DisciplinaIndividual disciplina) {
+        return false;
+    }
+
+    public Resultado resultadoPara(Socio socio) {
+        return null;
+    }
+
     public List<Socio> getAlineados() {
         return this.alineados;
     }

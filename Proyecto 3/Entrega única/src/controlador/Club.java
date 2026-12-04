@@ -34,8 +34,8 @@ public class Club {
         this.gestorTurnos = new GestorTurnos(repositorio, gestorUsuarios.getUsuarios());
         this.gestorTorneos = new GestorTorneos(repositorio, gestorUsuarios.getUsuarios(), gestorReservas.getDisciplinas(),
                 gestorEquipos.getDeportes());
-        this.gestorEstadisticas = new GestorEstadisticas(gestorEquipos, gestorCompetencias, gestorEntrenamientos,
-                gestorVentas);
+        this.gestorEstadisticas = new GestorEstadisticas(gestorUsuarios, gestorReservas, gestorEquipos,
+                gestorCompetencias, gestorEntrenamientos, gestorVentas);
     }
 
     public GestorUsuarios getGestorUsuarios() {
