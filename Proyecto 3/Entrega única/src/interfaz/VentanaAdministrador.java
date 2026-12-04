@@ -1,24 +1,16 @@
 package interfaz;
 
-import javax.swing.JFrame;
-import javax.swing.JLabel;
-import javax.swing.SwingConstants;
-
 import controlador.Club;
 import logica.usuarios.Administrador;
 
-public class VentanaAdministrador extends JFrame {
+public class VentanaAdministrador extends VentanaBase {
 	private static final long serialVersionUID = 1L;
-	private Club club;
-	private Administrador administrador;
 
 	public VentanaAdministrador(Club club, Administrador administrador) {
-		this.club = club;
-		this.administrador = administrador;
-		setTitle("Club Deportivo Seneca - Administrador " + administrador.getLogin());
-		setDefaultCloseOperation(EXIT_ON_CLOSE);
-		setSize(900, 600);
-		setLocationRelativeTo(null);
-		add(new JLabel("Ventana del administrador - esqueleto", SwingConstants.CENTER));
+		super(club, "Club Deportivo Seneca - Administrador " + administrador.getLogin(), administrador.getLogin());
+		agregarSeccion("Torneos", new PanelTorneos(club, administrador));
+		agregarSeccion("Historiales", new PanelHistoriales(club));
+		agregarSeccion("Ventas", new PanelVentas(club, administrador));
+		agregarSeccion("Ranking",new PanelRanking(club));
 	}
 }
