@@ -88,6 +88,10 @@ public class DialogoCompra extends JDialog implements ActionListener {
 		JPanel datos = new JPanel(new GridLayout(0, 1, 5, 5));
 		etiquetaSubtotal = new JLabel();
 		datos.add(etiquetaSubtotal);
+		if (usuario.getPorcentajeDescuento() > 0) {
+			datos.add(new JLabel("Descuento " + Math.round(usuario.getPorcentajeDescuento() * 100)
+					+ "% incluido en el total"));
+		}
 		datos.add(new JLabel("Propina (cafeteria) %"));
 		campoPropina = new JTextField("10");
 		datos.add(campoPropina);
@@ -257,6 +261,9 @@ public class DialogoCompra extends JDialog implements ActionListener {
 				club.getGestorVentas().redimirBono((Socio) usuario, bono, venta);
 			}
 			Mensajes.info(this, "Compra realizada. Total: $" + Math.round(venta.calcularTotal())
+					+ (usuario.getPorcentajeDescuento() > 0
+							? "\nDescuento aplicado: " + Math.round(usuario.getPorcentajeDescuento() * 100) + "%"
+							: "")
 					+ "\nPuntos de fidelidad: " + usuario.getPuntosFidelidad());
 			dispose();
 		} catch (NumberFormatException ex) {
