@@ -29,6 +29,14 @@ public class GestorEquipos {
         return deportes;
     }
 
+    public ArrayList<Equipo> getEquipos() {
+        ArrayList<Equipo> equipos = new ArrayList<Equipo>();
+        for (DeporteConjunto d : deportes) {
+            equipos.addAll(d.getEquipos());
+        }
+        return equipos;
+    }
+
     // Dato inicial
     public void agregarDeporte(DeporteConjunto deporte) throws Exception {
         for (DeporteConjunto d : deportes) {

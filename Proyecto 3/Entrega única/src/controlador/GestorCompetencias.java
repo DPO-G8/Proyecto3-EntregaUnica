@@ -63,6 +63,16 @@ public class GestorCompetencias {
         return partidos;
     }
 
+    public ArrayList<Competencia> competenciasDe(Equipo equipo) {
+        ArrayList<Competencia> resultado = new ArrayList<Competencia>();
+        for (Competencia c : competencias) {
+            if (estaInscrito(equipo, c)) {
+                resultado.add(c);
+            }
+        }
+        return resultado;
+    }
+
     // Dato inicial
     public void agregarCompetencia(Competencia competencia) throws Exception {
         for (Competencia c : competencias) {

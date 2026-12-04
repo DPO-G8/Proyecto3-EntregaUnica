@@ -9,5 +9,6 @@ public class VentanaEntrenador extends VentanaBase {
 	public VentanaEntrenador(Club club, Entrenador entrenador) {
 		super(club, "Club Deportivo Seneca - Entrenador " + entrenador.getLogin(), entrenador.getLogin());
 		agregarSeccion("Competencias", new PanelCompetencias(club, entrenador));
+		agregarSeccion("Graficas", new PanelGraficas(club, entrenador));
 	}
 }

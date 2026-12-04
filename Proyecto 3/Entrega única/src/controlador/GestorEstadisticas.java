@@ -118,6 +118,10 @@ public class GestorEstadisticas {
         return resultado;
     }
 
+    public String nombreEstadistica(String nombreEquipo) throws Exception {
+        return gestorEquipos.buscarEquipo(nombreEquipo).getDeporte().getNombreEstadistica();
+    }
+
     public Map<LocalDate, Double> ventasPorDia(Usuario quien, String rubro, LocalDate desde, LocalDate hasta)
             throws Exception {
         validarPeriodo(desde, hasta);

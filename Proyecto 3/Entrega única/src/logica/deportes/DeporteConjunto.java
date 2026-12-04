@@ -3,6 +3,8 @@ package logica.deportes;
 import java.util.ArrayList;
 import java.util.List;
 
+import logica.Texto;
+
 public class DeporteConjunto {
     private String nombre;
     private int minimoJugadoresHabilitados;
@@ -20,6 +22,10 @@ public class DeporteConjunto {
 
     public int getMinimoJugadores() {
         return this.minimoJugadoresHabilitados;
+    }
+
+    public String getNombreEstadistica() {
+        return Texto.iguales(this.nombre, "Futbol") ? "Goles" : "Puntos";
     }
 
     public List<Equipo> getEquipos() {

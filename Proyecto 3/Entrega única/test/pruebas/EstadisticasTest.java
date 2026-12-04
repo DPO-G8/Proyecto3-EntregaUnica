@@ -317,6 +317,32 @@ public class EstadisticasTest {
 	}
 
 	@Test
+	public void testEquiposDeTodosLosDeportes() {
+		assertEquals(2, club.getGestorEquipos().getEquipos().size());
+	}
+
+	@Test
+	public void testCompetenciasDeUnEquipo() throws Exception {
+		assertEquals(1, club.getGestorCompetencias().competenciasDe(club.getGestorEquipos().buscarEquipo("Millos")).size());
+		assertEquals("Copa", club.getGestorCompetencias().competenciasDe(club.getGestorEquipos().buscarEquipo("Tiburones"))
+				.get(0).getNombre());
+	}
+
+	@Test
+	public void testNombreEstadisticaDeUnEquipo() throws Exception {
+		assertEquals("Goles", estadisticas.nombreEstadistica("Millos"));
+		assertEquals("Puntos", estadisticas.nombreEstadistica("Tiburones"));
+		assertThrows(Exception.class, () -> estadisticas.nombreEstadistica("No existe"));
+	}
+
+	@Test
+	public void testNombreEstadisticaPorDeporte() {
+		assertEquals("Goles", new DeporteConjunto("Futbol", 1).getNombreEstadistica());
+		assertEquals("Puntos", new DeporteConjunto("Baloncesto", 1).getNombreEstadistica());
+		assertEquals("Puntos", new DeporteConjunto("Voleibol", 1).getNombreEstadistica());
+	}
+
+	@Test
 	public void testVentasPeriodoInvalido() {
 		LocalDate hoy = LocalDate.now();
 		Exception e = assertThrows(Exception.class,
