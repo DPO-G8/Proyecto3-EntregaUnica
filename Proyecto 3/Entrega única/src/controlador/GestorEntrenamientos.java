@@ -45,7 +45,7 @@ public class GestorEntrenamientos {
             throw new Exception("Solo un entrenador puede crear sesiones de entrenamiento");
         }
         Equipo equipo = gestorEquipos.buscarEquipo(nombreEquipo);
-        if (!((Entrenador) quien).dirige(equipo)) {
+        if (!equipo.esDirigidoPor(quien)) {
             throw new Exception("El entrenador no dirige el equipo " + nombreEquipo);
         }
         if (duracionMinutos <= 0) {

@@ -49,7 +49,7 @@ public class GestorCompetencias {
         this.partidos = repositorio.cargarPartidos(usuarios, gestorEquipos.getDeportes(), competencias,
                 gestorReservas.getDisciplinas());
         for (Partido p : partidos) {
-            if (p instanceof PartidoCompetencia && !p.getMarcador().isEmpty()) {
+            if (p instanceof PartidoCompetencia && p.tieneMarcador()) {
                 ((PartidoCompetencia) p).getEquipo().sumarPuntosCompetencia(puntosDe((PartidoCompetencia) p));
             }
         }
@@ -139,7 +139,7 @@ public class GestorCompetencias {
         exigirEntrenadorDe(quien, partido.getEquipo());
         // calcularPuntos lanza excepcion si el resultado no es valido para el deporte (p. ej. empate en baloncesto)
         int nuevos = partido.getCompetencia().calcularPuntos(golesFavor, golesContra);
-        int anteriores = partido.getMarcador().isEmpty() ? 0 : puntosDe(partido);
+        int anteriores = partido.tieneMarcador() ? puntosDe(partido) : 0;
         partido.setMarcador(golesFavor + "-" + golesContra);
         partido.getEquipo().sumarPuntosCompetencia(nuevos - anteriores);
         repositorio.guardarPartidos(partidos);
@@ -182,7 +182,7 @@ public class GestorCompetencias {
         if (!partidos.contains(partido)) {
             throw new Exception("El partido de practica no esta registrado en el club");
         }
-        if (!partido.getMarcador().isEmpty()) {
+        if (partido.tieneMarcador()) {
             throw new Exception("El partido ya tiene resultado: " + partido.getMarcador());
         }
         if (partido.getFecha().isAfter(LocalDate.now())) {
@@ -225,8 +225,7 @@ public class GestorCompetencias {
     }
 
     private int puntosDe(PartidoCompetencia partido) throws Exception {
-        String[] partes = partido.getMarcador().split("-");
-        return partido.getCompetencia().calcularPuntos(Integer.parseInt(partes[0]), Integer.parseInt(partes[1]));
+        return partido.getCompetencia().calcularPuntos(partido.getMarcadorA(), partido.getMarcadorB());
     }
 
     // Tabla de posiciones
@@ -238,9 +237,8 @@ public class GestorCompetencias {
         }
         for (Partido p : partidos) {
             if (p instanceof PartidoCompetencia && ((PartidoCompetencia) p).getCompetencia() == competencia
-                    && !p.getMarcador().isEmpty()) {
-                String[] partes = p.getMarcador().split("-");
-                int ganados = competencia.calcularPuntos(Integer.parseInt(partes[0]), Integer.parseInt(partes[1]));
+                    && p.tieneMarcador()) {
+                int ganados = competencia.calcularPuntos(p.getMarcadorA(), p.getMarcadorB());
                 Equipo equipo = ((PartidoCompetencia) p).getEquipo();
                 puntos.put(equipo, puntos.get(equipo) + ganados);
             }
@@ -273,7 +271,7 @@ public class GestorCompetencias {
     public String proximaPosicion(Socio socio) throws Exception {
         PartidoCompetencia proximo = null;
         for (Partido p : partidos) {
-            if (p instanceof PartidoCompetencia && p.getMarcador().isEmpty() && !p.getFecha().isBefore(LocalDate.now())
+            if (p instanceof PartidoCompetencia && !p.tieneMarcador() && !p.getFecha().isBefore(LocalDate.now())
                     && p.getAlineados().contains(socio)
                     && (proximo == null || p.getFecha().isBefore(proximo.getFecha()))) {
                 proximo = (PartidoCompetencia) p;
@@ -359,7 +357,7 @@ public class GestorCompetencias {
     // ---------------------------------------------------------------- ayudas
 
     private void exigirEntrenadorDe(Usuario quien, Equipo equipo) throws Exception {
-        if (!(quien instanceof Entrenador) || !((Entrenador) quien).dirige(equipo)) {
+        if (!equipo.esDirigidoPor(quien)) {
             throw new Exception("Solo el entrenador del equipo " + equipo.getNombre() + " puede hacer esto");
         }
     }

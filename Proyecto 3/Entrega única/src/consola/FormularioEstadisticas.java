@@ -40,7 +40,8 @@ public class FormularioEstadisticas {
             return new EstadisticaBaloncesto(socio, partido, entrada.entero("Puntos", 0, max), entrada.entero("Rebotes", 0, max));
         }
         if(Texto.iguales(deporte, "Voleibol")) {
-            return new EstadisticaVoleibol(socio, partido, entrada.entero("Aces", 0, max), entrada.entero("Bloqueos", 0, max));
+            return new EstadisticaVoleibol(socio, partido, entrada.entero("Puntos", 0, max), entrada.entero("Aces", 0, max),
+                    entrada.entero("Bloqueos", 0, max));
         }
         if(Texto.iguales(deporte, "Tenis de mesa")) {
             return new EstadisticaTenisMesa(socio, partido, entrada.entero("Sets ganados", 0, 7), entrada.entero("Puntos totales", 0, max));

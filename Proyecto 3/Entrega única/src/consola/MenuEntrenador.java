@@ -105,7 +105,7 @@ public class MenuEntrenador {
                 .opcion("Registrar resultado de un partido de practica (como rival)", () -> {
                     List<PartidoPractica> mios = new ArrayList<PartidoPractica>();
                     for (Partido p : club.getGestorCompetencias().getPartidos()) {
-                        if (p instanceof PartidoPractica && p.getMarcador().isEmpty()
+                        if (p instanceof PartidoPractica && !p.tieneMarcador()
                                 && ((PartidoPractica) p).getRival() == entrenador) {
                             mios.add((PartidoPractica) p);
                         }
@@ -146,7 +146,7 @@ public class MenuEntrenador {
         List<PartidoCompetencia> lista = new ArrayList<PartidoCompetencia>();
         for (Partido p : club.getGestorCompetencias().getPartidos()) {
             if (p instanceof PartidoCompetencia && entrenador.dirige(((PartidoCompetencia) p).getEquipo())
-                    && (!soloPendientes || p.getMarcador().isEmpty())) {
+                    && (!soloPendientes || !p.tieneMarcador())) {
                 lista.add((PartidoCompetencia) p);
             }
         }

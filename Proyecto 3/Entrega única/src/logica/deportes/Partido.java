@@ -31,6 +31,22 @@ public abstract class Partido {
         this.marcador = marcador;
     }
 
+    public boolean tieneMarcador() {
+        return !this.marcador.isEmpty();
+    }
+
+    public int getMarcadorA() {
+        return Integer.parseInt(this.marcador.split("-")[0]);
+    }
+
+    public int getMarcadorB() {
+        return Integer.parseInt(this.marcador.split("-")[1]);
+    }
+
+    public boolean esDelEquipo(Equipo equipo) {
+        return false;
+    }
+
     public List<Socio> getAlineados() {
         return this.alineados;
     }

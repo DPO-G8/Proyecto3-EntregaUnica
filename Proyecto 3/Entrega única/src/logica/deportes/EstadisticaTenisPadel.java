@@ -31,4 +31,9 @@ public class EstadisticaTenisPadel extends Estadistica {
     public int getErroresNoForzados() {
         return this.erroresNoForzados;
     }
+
+    @Override
+    public int valorPrincipal() {
+        return getSetsGanados();
+    }
 }

@@ -31,4 +31,9 @@ public class EstadisticaFutbol extends Estadistica {
     public int getTarjetasRojas() {
         return this.tarjetasRojas;
     }
+
+    @Override
+    public int valorPrincipal() {
+        return getGoles();
+    }
 }

@@ -394,7 +394,7 @@ public class RepositorioJSON implements RepositorioDatos {
 	                je.put("categoria", e.getCategoria());
 	                je.put("cupoMaximo", e.getCupoMaximo());
 	                for (Usuario u : usuarios) {
-	                    if (u instanceof Entrenador && ((Entrenador) u).dirige(e)) {
+	                    if (e.esDirigidoPor(u)) {
 	                        je.put("entrenador", u.getLogin());
 	                    }
 	                }
@@ -630,6 +630,7 @@ public class RepositorioJSON implements RepositorioDatos {
 	        } else if (e instanceof EstadisticaVoleibol) {
 	            EstadisticaVoleibol v = (EstadisticaVoleibol) e;
 	            je.put("tipo", "VOLEIBOL");
+	            je.put("puntos", v.getPuntos());
 	            je.put("aces", v.getAces());
 	            je.put("bloqueos", v.getBloqueos());
 	        } else if (e instanceof EstadisticaTenisMesa) {
@@ -656,7 +657,8 @@ public class RepositorioJSON implements RepositorioDatos {
 	        case "BALONCESTO":
 	            return new EstadisticaBaloncesto(socio, partido, je.getInt("puntos"), je.getInt("rebotes"));
 	        case "VOLEIBOL":
-	            return new EstadisticaVoleibol(socio, partido, je.getInt("aces"), je.getInt("bloqueos"));
+	            return new EstadisticaVoleibol(socio, partido, je.optInt("puntos", 0), je.getInt("aces"),
+	                    je.getInt("bloqueos"));
 	        case "TENIS_MESA":
 	            return new EstadisticaTenisMesa(socio, partido, je.getInt("setsGanados"), je.getInt("puntosTotales"));
 	        default:

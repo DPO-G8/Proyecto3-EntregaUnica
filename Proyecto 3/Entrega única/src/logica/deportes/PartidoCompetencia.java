@@ -37,6 +37,11 @@ public class PartidoCompetencia extends Partido {
         return this.competencia;
     }
 
+    @Override
+    public boolean esDelEquipo(Equipo equipo) {
+        return this.equipo == equipo;
+    }
+
     public Equipo getEquipo() {
         return this.equipo;
     }

@@ -4,7 +4,9 @@ import java.util.ArrayList;
 import java.util.List;
 
 import logica.Texto;
+import logica.usuarios.Entrenador;
 import logica.usuarios.Socio;
+import logica.usuarios.Usuario;
 import java.util.HashSet;
 public class Equipo {
     private String nombre;
@@ -121,6 +123,10 @@ public class Equipo {
         partido.registroAlineacion(jugadores);
     }
 
+    public boolean esDirigidoPor(Usuario usuario) {
+        return usuario instanceof Entrenador && ((Entrenador) usuario).dirige(this);
+    }
+
     private int edadMaximaCategoria() {
         if (Texto.iguales(this.categoria, "Sub-13")) {
             return 13;
@@ -134,7 +140,7 @@ public class Equipo {
         return 0;
     }
 
-    private boolean estaEnPlantilla(Socio socio) {
+    public boolean estaEnPlantilla(Socio socio) {
         for (InscripcionEquipo inscripcion : this.plantilla) {
             if (inscripcion.getSocio() == socio) {
                 return true;

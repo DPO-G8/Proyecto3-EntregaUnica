@@ -19,4 +19,9 @@ public class EstadisticaTenisMesa extends Estadistica {
     public int getPuntosTotales() {
         return this.puntosTotales;
     }
+
+    @Override
+    public int valorPrincipal() {
+        return getSetsGanados();
+    }
 }

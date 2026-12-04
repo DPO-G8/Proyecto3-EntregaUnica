@@ -138,7 +138,7 @@ public class MainEmpleado {
     }
 
     static String partido(Partido p) {
-        String marcador = p.getMarcador().isEmpty() ? "sin resultado" : p.getMarcador();
+        String marcador = p.tieneMarcador() ? p.getMarcador() : "sin resultado";
         String que;
         if (p instanceof PartidoCompetencia) {
             PartidoCompetencia pc = (PartidoCompetencia) p;

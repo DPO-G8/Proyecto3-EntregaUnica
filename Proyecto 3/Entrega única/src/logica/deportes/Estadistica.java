@@ -18,4 +18,6 @@ public abstract class Estadistica {
     public Partido getPartido() {
         return this.partido;
     }
+
+    public abstract int valorPrincipal();
 }

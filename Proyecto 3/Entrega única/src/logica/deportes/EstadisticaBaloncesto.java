@@ -19,4 +19,9 @@ public class EstadisticaBaloncesto extends Estadistica {
     public int getRebotes() {
         return this.rebotes;
     }
+
+    @Override
+    public int valorPrincipal() {
+        return getPuntos();
+    }
 }

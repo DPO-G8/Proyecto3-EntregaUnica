@@ -13,6 +13,7 @@ public class Club {
     private final GestorEntrenamientos gestorEntrenamientos;
     private final GestorTurnos gestorTurnos;
     private final GestorTorneos gestorTorneos;
+    private final GestorEstadisticas gestorEstadisticas;
 
     // Usa la carpeta datos
     public Club() throws Exception {
@@ -33,6 +34,8 @@ public class Club {
         this.gestorTurnos = new GestorTurnos(repositorio, gestorUsuarios.getUsuarios());
         this.gestorTorneos = new GestorTorneos(repositorio, gestorUsuarios.getUsuarios(), gestorReservas.getDisciplinas(),
                 gestorEquipos.getDeportes());
+        this.gestorEstadisticas = new GestorEstadisticas(gestorEquipos, gestorCompetencias, gestorEntrenamientos,
+                gestorVentas);
     }
 
     public GestorUsuarios getGestorUsuarios() {
@@ -69,5 +72,9 @@ public class Club {
 
     public GestorTorneos getGestorTorneos() {
         return gestorTorneos;
+    }
+
+    public GestorEstadisticas getGestorEstadisticas() {
+        return gestorEstadisticas;
     }
 }

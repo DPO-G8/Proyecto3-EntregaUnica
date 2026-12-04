@@ -67,6 +67,16 @@ public class SesionEntrenamiento {
         return this.asistencias;
     }
 
+    public int contarPresentes() {
+        int presentes = 0;
+        for (Asistencia a : this.asistencias) {
+            if (!Asistencia.FALTO.equals(a.getEstado())) {
+                presentes++;
+            }
+        }
+        return presentes;
+    }
+
     public void registrarAsistencia(Socio socio, String estado, int nota, String comentario) throws Exception {
         String estadoValido;
         if (Texto.iguales(estado, Asistencia.ASISTIO)) {

@@ -112,7 +112,7 @@ public class MainSocio {
                 .opcion("Registrar resultado de un partido de practica", () -> {
                     List<PartidoPractica> mios = new ArrayList<PartidoPractica>();
                     for (Partido p : club.getGestorCompetencias().getPartidos()) {
-                        if (p instanceof PartidoPractica && p.getMarcador().isEmpty()
+                        if (p instanceof PartidoPractica && !p.tieneMarcador()
                                 && ((PartidoPractica) p).getJugadores().contains(socio)) {
                             mios.add((PartidoPractica) p);
                         }

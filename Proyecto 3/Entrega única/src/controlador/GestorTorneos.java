@@ -22,7 +22,6 @@ import logica.torneos.TorneoIndividual;
 import logica.usuarios.Administrador;
 import logica.usuarios.Bono;
 import logica.usuarios.Empleado;
-import logica.usuarios.Entrenador;
 import logica.usuarios.Socio;
 import logica.usuarios.Turno;
 import logica.usuarios.Usuario;
@@ -398,7 +397,7 @@ public class GestorTorneos {
 	}
 
 	private void exigirEntrenadorDe(Usuario quien, Equipo equipo, String accion) throws Exception {
-		if (!(quien instanceof Entrenador) || !((Entrenador) quien).dirige(equipo)) {
+		if (!equipo.esDirigidoPor(quien)) {
 			throw new Exception("Solo el entrenador del equipo " + equipo.getNombre() + " puede " + accion);
 		}
 	}
