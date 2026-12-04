@@ -2,7 +2,7 @@
   {
     "precio": 100000,
     "tipo": "ARTICULO",
-    "ubicacion": "Estante A",
+    "ubicacion": "Estante D",
     "categoria": "Raquetas",
     "id": 1,
     "nombre": "Raqueta",
@@ -79,6 +79,6 @@
     "categoria": "Ropa deportiva",
     "id": 10,
     "nombre": "Medias",
-    "cantidadDisponible": 20
+    "cantidadDisponible": 30
   }
 ]
