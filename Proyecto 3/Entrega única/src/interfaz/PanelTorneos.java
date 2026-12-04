@@ -462,7 +462,7 @@ public class PanelTorneos extends JPanel implements ActionListener, ListSelectio
 				+ ": " + resultado;
 	}
 
-	private String dinero(double valor) {
+	static String dinero(double valor) {
 		return "$" + String.format("%,.0f", valor);
 	}
 }

@@ -26,9 +26,9 @@ public class VentanaBase extends JFrame {
 
 	private static final long serialVersionUID = 1L;
 
-	private static final Color FONDO_ARRIBA = new Color(28, 42, 74);
+	static final Color FONDO_ARRIBA = new Color(28, 42, 74);
 	private static final Color FONDO_ABAJO = new Color(16, 24, 46);
-	private static final Color SELECCION = new Color(52, 84, 150);
+	static final Color SELECCION = new Color(52, 84, 150);
 
 	protected Club club;
 
