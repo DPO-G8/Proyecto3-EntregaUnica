@@ -1,0 +1,54 @@
+[
+  {
+    "fecha": "2026-12-04",
+    "tipo": "Tecnico",
+    "entrenador": "entrenador1",
+    "hora": "16:00",
+    "equipo": "Leones",
+    "duracion": 90,
+    "instalacion": 1,
+    "asistencias": [
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador1",
+        "comentario": "Buen ritmo",
+        "nota": 4
+      },
+      {
+        "estado": "LLEGO_TARDE",
+        "socio": "jugador2",
+        "comentario": "Llego 10 minutos tarde",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador5",
+        "comentario": "Excelente definicion",
+        "nota": 5
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-05",
+    "tipo": "Fisico",
+    "entrenador": "entrenador1",
+    "hora": "16:00",
+    "equipo": "Leones",
+    "duracion": 90,
+    "instalacion": 1,
+    "asistencias": [
+      {
+        "estado": "FALTO",
+        "socio": "jugador1",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador5",
+        "comentario": "",
+        "nota": 4
+      }
+    ]
+  }
+]

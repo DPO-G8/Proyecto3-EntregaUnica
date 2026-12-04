@@ -8,7 +8,9 @@ public class VentanaSocio extends VentanaBase {
 
 	public VentanaSocio(Club club, Socio socio) {
 		super(club, "Club Deportivo Seneca - Socio " + socio.getLogin(), socio.getLogin());
+		agregarSeccion("Mi perfil", new PanelPerfil(club, socio));
 		agregarSeccion("Tienda", new PanelTienda(club, socio));
+		agregarSeccion("Mi desempeno", new PanelDesempeno(club, socio));
 		agregarSeccion("Torneos", new PanelTorneos(club, socio));
 	}
 }

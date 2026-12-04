@@ -1,0 +1,67 @@
+[
+  {
+    "escenario": "Cancha Principal",
+    "fecha": "2026-11-24",
+    "alineados": [
+      "jugador1",
+      "jugador2",
+      "jugador3",
+      "jugador4",
+      "jugador5",
+      "jugador6",
+      "jugador7"
+    ],
+    "estadisticas": [
+      {
+        "tipo": "FUTBOL",
+        "amarillas": 0,
+        "socio": "jugador5",
+        "rojas": 0,
+        "goles": 2,
+        "asistencias": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "amarillas": 1,
+        "socio": "jugador1",
+        "rojas": 0,
+        "goles": 0,
+        "asistencias": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "amarillas": 0,
+        "socio": "jugador2",
+        "rojas": 0,
+        "goles": 0,
+        "asistencias": 1
+      }
+    ],
+    "tipo": "COMPETENCIA",
+    "fase": "Jornada 1",
+    "equipo": "Leones",
+    "institucionRival": "Los Halcones",
+    "marcador": "2-1",
+    "competencia": "Torneo de los Cerros"
+  },
+  {
+    "escenario": "Cancha Principal",
+    "fecha": "2026-12-11",
+    "alineados": [
+      "jugador1",
+      "jugador2",
+      "jugador3",
+      "jugador4",
+      "jugador5",
+      "jugador6",
+      "jugador7"
+    ],
+    "estadisticas": [],
+    "tipo": "COMPETENCIA",
+    "fase": "Jornada 2",
+    "equipo": "Leones",
+    "institucionRival": "Los Tigres",
+    "marcador": "",
+    "competencia": "Torneo de los Cerros"
+  }
+]
