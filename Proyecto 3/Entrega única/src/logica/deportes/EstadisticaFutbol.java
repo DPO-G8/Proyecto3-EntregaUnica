@@ -36,4 +36,10 @@ public class EstadisticaFutbol extends Estadistica {
     public int valorPrincipal() {
         return getGoles();
     }
+
+    @Override
+    public String detalle() {
+        return "Goles " + goles + ", Asistencias " + asistencias + ", Amarillas " + tarjetasAmarillas + ", Rojas "
+                + tarjetasRojas;
+    }
 }

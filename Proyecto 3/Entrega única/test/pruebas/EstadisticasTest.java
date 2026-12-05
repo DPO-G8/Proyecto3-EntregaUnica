@@ -317,6 +317,39 @@ public class EstadisticasTest {
 	}
 
 	@Test
+	public void testEstadisticasDeEquipoSoloDeSusPartidos() throws Exception {
+		PartidoCompetencia millos = jugarPartido("Millos", LocalDate.now(), 1, 0);
+		PartidoCompetencia tiburones = jugarPartido("Tiburones", LocalDate.now(), 80, 70);
+		club.getGestorCompetencias().convocar(entrenador, millos, logins("ana"));
+		club.getGestorCompetencias().convocar(entrenador, tiburones, logins("ana"));
+		club.getGestorCompetencias().registrarEstadistica(entrenador, millos,
+				new EstadisticaFutbol(ana, millos, 1, 2, 0, 0));
+		club.getGestorCompetencias().registrarEstadistica(entrenador, tiburones,
+				new EstadisticaBaloncesto(ana, tiburones, 20, 5));
+		assertEquals(1, club.getGestorCompetencias().estadisticasDeEquipo(entrenador, "Millos").size());
+		assertEquals("Goles 1, Asistencias 2, Amarillas 0, Rojas 0",
+				club.getGestorCompetencias().estadisticasDeEquipo(entrenador, "Millos").get(0).detalle());
+		assertEquals("Puntos 20, Rebotes 5",
+				club.getGestorCompetencias().estadisticasDeEquipo(entrenador, "Tiburones").get(0).detalle());
+	}
+
+	@Test
+	public void testSesionesDeUnEntrenadorMasRecientesPrimero() throws Exception {
+		DisciplinaIndividual padel = new DisciplinaIndividual("Padel", 2);
+		padel.agregarInstalacion(new Instalacion(1, "Cancha Padel 1", 4, false, "Padel"));
+		club.getGestorReservas().agregarDisciplina(padel);
+		LocalDate manana = LocalDate.now().plusDays(1);
+		club.getGestorEntrenamientos().crearSesion(entrenador, manana, LocalTime.of(8, 0), 60, "Tecnica", 1, "Millos");
+		club.getGestorEntrenamientos().crearSesion(entrenador, manana.plusDays(3), LocalTime.of(8, 0), 60, "Fisica", 1,
+				"Millos");
+		Entrenador otro = new Entrenador("entrenador2", "1", "COD-E2");
+		club.getGestorUsuarios().agregarUsuario(otro);
+		assertEquals(2, club.getGestorEntrenamientos().sesionesDe(entrenador).size());
+		assertEquals(manana.plusDays(3), club.getGestorEntrenamientos().sesionesDe(entrenador).get(0).getFecha());
+		assertEquals(0, club.getGestorEntrenamientos().sesionesDe(otro).size());
+	}
+
+	@Test
 	public void testEquiposDeTodosLosDeportes() {
 		assertEquals(2, club.getGestorEquipos().getEquipos().size());
 	}

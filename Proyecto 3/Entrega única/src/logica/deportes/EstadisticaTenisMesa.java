@@ -24,4 +24,9 @@ public class EstadisticaTenisMesa extends Estadistica {
     public int valorPrincipal() {
         return getSetsGanados();
     }
+
+    @Override
+    public String detalle() {
+        return "Sets ganados " + setsGanados + ", Puntos totales " + puntosTotales;
+    }
 }

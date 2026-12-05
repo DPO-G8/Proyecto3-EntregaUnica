@@ -20,4 +20,6 @@ public abstract class Estadistica {
     }
 
     public abstract int valorPrincipal();
+
+    public abstract String detalle();
 }

@@ -272,7 +272,11 @@ public class GestorCompetencias {
         exigirEntrenadorDe(quien, equipo);
         ArrayList<Estadistica> resultado = new ArrayList<Estadistica>();
         for (InscripcionEquipo i : equipo.getPlantilla()) {
-            resultado.addAll(i.getSocio().getEstadisticas());
+            for (Estadistica e : i.getSocio().getEstadisticas()) {
+                if (e.getPartido().esDelEquipo(equipo)) {
+                    resultado.add(e);
+                }
+            }
         }
         return resultado;
     }

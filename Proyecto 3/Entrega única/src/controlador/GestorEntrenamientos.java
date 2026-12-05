@@ -3,6 +3,8 @@ package controlador;
 import java.time.LocalDate;
 import java.time.LocalTime;
 import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Comparator;
 import java.util.Map;
 
 import logica.deportes.Asistencia;
@@ -100,6 +102,23 @@ public class GestorEntrenamientos {
         }
         sesion.registrarAsistencia((Socio) u, estado, nota, comentario);
         repositorio.guardarSesiones(sesiones);
+    }
+
+    public ArrayList<SesionEntrenamiento> sesionesDe(Entrenador entrenador) {
+        ArrayList<SesionEntrenamiento> resultado = new ArrayList<SesionEntrenamiento>();
+        for (SesionEntrenamiento s : sesiones) {
+            if (s.getEntrenador() == entrenador) {
+                resultado.add(s);
+            }
+        }
+        Collections.sort(resultado, new Comparator<SesionEntrenamiento>() {
+            @Override
+            public int compare(SesionEntrenamiento a, SesionEntrenamiento b) {
+                int porFecha = b.getFecha().compareTo(a.getFecha());
+                return porFecha != 0 ? porFecha : b.getHora().compareTo(a.getHora());
+            }
+        });
+        return resultado;
     }
 
     // RF12 Socio

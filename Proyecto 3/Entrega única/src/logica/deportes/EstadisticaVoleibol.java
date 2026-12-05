@@ -30,4 +30,9 @@ public class EstadisticaVoleibol extends Estadistica {
     public int valorPrincipal() {
         return getPuntos();
     }
+
+    @Override
+    public String detalle() {
+        return "Puntos " + puntos + ", Aces " + aces + ", Bloqueos " + bloqueos;
+    }
 }

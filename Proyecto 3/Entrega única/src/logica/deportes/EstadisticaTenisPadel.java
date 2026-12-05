@@ -36,4 +36,10 @@ public class EstadisticaTenisPadel extends Estadistica {
     public int valorPrincipal() {
         return getSetsGanados();
     }
+
+    @Override
+    public String detalle() {
+        return "Sets ganados " + setsGanados + ", Games ganados " + gamesGanados + ", Aces " + aces
+                + ", Errores no forzados " + erroresNoForzados;
+    }
 }

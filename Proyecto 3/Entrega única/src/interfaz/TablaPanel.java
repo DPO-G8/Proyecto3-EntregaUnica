@@ -52,6 +52,14 @@ public class TablaPanel extends JPanel {
 		return fila < 0 ? null : modelo.getValueAt(fila, columna);
 	}
 
+	public void seleccionarFila(int filaModelo) {
+		if (filaModelo < 0 || filaModelo >= modelo.getRowCount()) {
+			return;
+		}
+		int vista = tabla.convertRowIndexToView(filaModelo);
+		tabla.setRowSelectionInterval(vista, vista);
+	}
+
 	public void alSeleccionar(ListSelectionListener oyente) {
 		tabla.getSelectionModel().addListSelectionListener(oyente);
 	}
