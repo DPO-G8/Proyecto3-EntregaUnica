@@ -5,18 +5,21 @@
     "temporada": "2026",
     "categoria": "Mayores",
     "formato": "Liga",
-    "inscripciones": [{
-      "nomina": [
-        "jugador1",
-        "jugador2",
-        "jugador3",
-        "jugador4",
-        "jugador5",
-        "jugador6",
-        "jugador7"
-      ],
-      "equipo": "Leones"
-    }],
+    "inscripciones": [
+      {
+        "nomina": [
+          "jugador1",
+          "jugador2",
+          "jugador3",
+          "jugador4",
+          "jugador5",
+          "jugador6",
+          "jugador7",
+          "jugador8"
+        ],
+        "equipo": "Leones"
+      }
+    ],
     "nominaMinima": 7,
     "nombre": "Torneo de los Cerros"
   },

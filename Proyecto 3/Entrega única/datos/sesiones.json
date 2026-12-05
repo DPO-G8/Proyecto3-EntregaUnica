@@ -1,7 +1,302 @@
 [
   {
-    "fecha": "2026-12-04",
+    "fecha": "2026-10-13",
     "tipo": "Tecnico",
+    "entrenador": "entrenador1",
+    "hora": "16:00",
+    "equipo": "Leones",
+    "duracion": 90,
+    "instalacion": 1,
+    "asistencias": [
+      {
+        "estado": "FALTO",
+        "socio": "jugador1",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador2",
+        "comentario": "Buena actitud",
+        "nota": 4
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador3",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador4",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador5",
+        "comentario": "",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador6",
+        "comentario": "Buen ritmo",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador7",
+        "comentario": "Buena actitud",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador8",
+        "comentario": "Mejoro la posesion",
+        "nota": 4
+      }
+    ]
+  },
+  {
+    "fecha": "2026-10-15",
+    "tipo": "Fisico",
+    "entrenador": "entrenador1",
+    "hora": "16:00",
+    "equipo": "Leones",
+    "duracion": 90,
+    "instalacion": 1,
+    "asistencias": [
+      {
+        "estado": "LLEGO_TARDE",
+        "socio": "jugador1",
+        "comentario": "Llego 10 minutos tarde",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador2",
+        "comentario": "Mejoro la posesion",
+        "nota": 5
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador3",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador4",
+        "comentario": "",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador5",
+        "comentario": "Buen ritmo",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador6",
+        "comentario": "Buena actitud",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador7",
+        "comentario": "Mejoro la posesion",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador8",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 5
+      }
+    ]
+  },
+  {
+    "fecha": "2026-10-20",
+    "tipo": "Tactico",
+    "entrenador": "entrenador1",
+    "hora": "16:00",
+    "equipo": "Leones",
+    "duracion": 90,
+    "instalacion": 1,
+    "asistencias": [
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador1",
+        "comentario": "Mejoro la posesion",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador2",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador3",
+        "comentario": "",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador4",
+        "comentario": "Buen ritmo",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador5",
+        "comentario": "Buena actitud",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador6",
+        "comentario": "Mejoro la posesion",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador7",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 5
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador8",
+        "comentario": "",
+        "nota": 0
+      }
+    ]
+  },
+  {
+    "fecha": "2026-10-22",
+    "tipo": "Fisico",
+    "entrenador": "entrenador1",
+    "hora": "16:00",
+    "equipo": "Leones",
+    "duracion": 90,
+    "instalacion": 1,
+    "asistencias": [
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador1",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 3
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador2",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador3",
+        "comentario": "Buen ritmo",
+        "nota": 5
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador4",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador5",
+        "comentario": "Mejoro la posesion",
+        "nota": 4
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador6",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador7",
+        "comentario": "",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador8",
+        "comentario": "Buen ritmo",
+        "nota": 4
+      }
+    ]
+  },
+  {
+    "fecha": "2026-10-27",
+    "tipo": "Tecnico",
+    "entrenador": "entrenador1",
+    "hora": "16:00",
+    "equipo": "Leones",
+    "duracion": 90,
+    "instalacion": 1,
+    "asistencias": [
+      {
+        "estado": "LLEGO_TARDE",
+        "socio": "jugador1",
+        "comentario": "Llego 10 minutos tarde",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador2",
+        "comentario": "Buen ritmo",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador3",
+        "comentario": "Buena actitud",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador4",
+        "comentario": "Mejoro la posesion",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador5",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador6",
+        "comentario": "",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador7",
+        "comentario": "Buen ritmo",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador8",
+        "comentario": "Buena actitud",
+        "nota": 5
+      }
+    ]
+  },
+  {
+    "fecha": "2026-10-29",
+    "tipo": "Tactico",
     "entrenador": "entrenador1",
     "hora": "16:00",
     "equipo": "Leones",
@@ -12,24 +307,54 @@
         "estado": "ASISTIO",
         "socio": "jugador1",
         "comentario": "Buen ritmo",
+        "nota": 5
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador2",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador3",
+        "comentario": "Mejoro la posesion",
         "nota": 4
       },
       {
-        "estado": "LLEGO_TARDE",
-        "socio": "jugador2",
-        "comentario": "Llego 10 minutos tarde",
-        "nota": 3
+        "estado": "ASISTIO",
+        "socio": "jugador4",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 5
       },
       {
         "estado": "ASISTIO",
         "socio": "jugador5",
-        "comentario": "Excelente definicion",
+        "comentario": "",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador6",
+        "comentario": "Buen ritmo",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador7",
+        "comentario": "Buena actitud",
         "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador8",
+        "comentario": "Mejoro la posesion",
+        "nota": 3
       }
     ]
   },
   {
-    "fecha": "2026-12-05",
+    "fecha": "2026-11-03",
     "tipo": "Fisico",
     "entrenador": "entrenador1",
     "hora": "16:00",
@@ -45,10 +370,587 @@
       },
       {
         "estado": "ASISTIO",
+        "socio": "jugador2",
+        "comentario": "Mejoro la posesion",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador3",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador4",
+        "comentario": "",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
         "socio": "jugador5",
+        "comentario": "Buen ritmo",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador6",
+        "comentario": "Buena actitud",
+        "nota": 5
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador7",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador8",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 4
+      }
+    ]
+  },
+  {
+    "fecha": "2026-11-05",
+    "tipo": "Tecnico",
+    "entrenador": "entrenador1",
+    "hora": "16:00",
+    "equipo": "Leones",
+    "duracion": 90,
+    "instalacion": 1,
+    "asistencias": [
+      {
+        "estado": "FALTO",
+        "socio": "jugador1",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "LLEGO_TARDE",
+        "socio": "jugador2",
+        "comentario": "Llego 10 minutos tarde",
+        "nota": 3
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador3",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador4",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador5",
+        "comentario": "Buena actitud",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador6",
+        "comentario": "Mejoro la posesion",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador7",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 4
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador8",
+        "comentario": "",
+        "nota": 0
+      }
+    ]
+  },
+  {
+    "fecha": "2026-11-10",
+    "tipo": "Tactico",
+    "entrenador": "entrenador1",
+    "hora": "16:00",
+    "equipo": "Leones",
+    "duracion": 90,
+    "instalacion": 1,
+    "asistencias": [
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador1",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador2",
+        "comentario": "",
+        "nota": 3
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador3",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador4",
+        "comentario": "Buena actitud",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador5",
+        "comentario": "Mejoro la posesion",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador6",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador7",
+        "comentario": "",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador8",
+        "comentario": "Buen ritmo",
+        "nota": 3
+      }
+    ]
+  },
+  {
+    "fecha": "2026-11-12",
+    "tipo": "Tecnico",
+    "entrenador": "entrenador1",
+    "hora": "16:00",
+    "equipo": "Leones",
+    "duracion": 90,
+    "instalacion": 1,
+    "asistencias": [
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador1",
+        "comentario": "",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador2",
+        "comentario": "Buen ritmo",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador3",
+        "comentario": "Buena actitud",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador4",
+        "comentario": "Mejoro la posesion",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador5",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador6",
+        "comentario": "",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador7",
+        "comentario": "Buen ritmo",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador8",
+        "comentario": "Buena actitud",
+        "nota": 4
+      }
+    ]
+  },
+  {
+    "fecha": "2026-11-17",
+    "tipo": "Fisico",
+    "entrenador": "entrenador1",
+    "hora": "16:00",
+    "equipo": "Leones",
+    "duracion": 90,
+    "instalacion": 1,
+    "asistencias": [
+      {
+        "estado": "LLEGO_TARDE",
+        "socio": "jugador1",
+        "comentario": "Llego 10 minutos tarde",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador2",
+        "comentario": "Buena actitud",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador3",
+        "comentario": "Mejoro la posesion",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador4",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador5",
+        "comentario": "",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador6",
+        "comentario": "Buen ritmo",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador7",
+        "comentario": "Buena actitud",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador8",
+        "comentario": "Mejoro la posesion",
+        "nota": 5
+      }
+    ]
+  },
+  {
+    "fecha": "2026-11-19",
+    "tipo": "Tactico",
+    "entrenador": "entrenador1",
+    "hora": "16:00",
+    "equipo": "Leones",
+    "duracion": 90,
+    "instalacion": 1,
+    "asistencias": [
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador1",
+        "comentario": "Buena actitud",
+        "nota": 5
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador2",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador3",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador4",
+        "comentario": "",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador5",
+        "comentario": "Buen ritmo",
+        "nota": 3
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador6",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador7",
+        "comentario": "Mejoro la posesion",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador8",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 3
+      }
+    ]
+  },
+  {
+    "fecha": "2026-11-24",
+    "tipo": "Tecnico",
+    "entrenador": "entrenador1",
+    "hora": "16:00",
+    "equipo": "Leones",
+    "duracion": 90,
+    "instalacion": 1,
+    "asistencias": [
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador1",
+        "comentario": "Mejoro la posesion",
+        "nota": 3
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador2",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador3",
+        "comentario": "",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador4",
+        "comentario": "Buen ritmo",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador5",
+        "comentario": "Buena actitud",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador6",
+        "comentario": "Mejoro la posesion",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador7",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador8",
         "comentario": "",
         "nota": 4
       }
     ]
+  },
+  {
+    "fecha": "2026-11-26",
+    "tipo": "Fisico",
+    "entrenador": "entrenador1",
+    "hora": "16:00",
+    "equipo": "Leones",
+    "duracion": 90,
+    "instalacion": 1,
+    "asistencias": [
+      {
+        "estado": "FALTO",
+        "socio": "jugador1",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "LLEGO_TARDE",
+        "socio": "jugador2",
+        "comentario": "Llego 10 minutos tarde",
+        "nota": 3
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador3",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador4",
+        "comentario": "Buena actitud",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador5",
+        "comentario": "Mejoro la posesion",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador6",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 3
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador7",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador8",
+        "comentario": "Buen ritmo",
+        "nota": 5
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-01",
+    "tipo": "Tactico",
+    "entrenador": "entrenador1",
+    "hora": "16:00",
+    "equipo": "Leones",
+    "duracion": 90,
+    "instalacion": 1,
+    "asistencias": [
+      {
+        "estado": "FALTO",
+        "socio": "jugador1",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador2",
+        "comentario": "Buen ritmo",
+        "nota": 3
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador3",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador4",
+        "comentario": "Mejoro la posesion",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador5",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador6",
+        "comentario": "",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador7",
+        "comentario": "Buen ritmo",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador8",
+        "comentario": "Buena actitud",
+        "nota": 3
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-04",
+    "tipo": "Tecnico",
+    "entrenador": "entrenador1",
+    "hora": "16:00",
+    "equipo": "Leones",
+    "duracion": 90,
+    "instalacion": 1,
+    "asistencias": [
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador1",
+        "comentario": "Buen ritmo",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador2",
+        "comentario": "Buena actitud",
+        "nota": 4
+      },
+      {
+        "estado": "FALTO",
+        "socio": "jugador3",
+        "comentario": "",
+        "nota": 0
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador4",
+        "comentario": "Intenso en los ejercicios",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador5",
+        "comentario": "",
+        "nota": 4
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador6",
+        "comentario": "Buen ritmo",
+        "nota": 5
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador7",
+        "comentario": "Buena actitud",
+        "nota": 3
+      },
+      {
+        "estado": "ASISTIO",
+        "socio": "jugador8",
+        "comentario": "Mejoro la posesion",
+        "nota": 4
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-05",
+    "tipo": "Fisico",
+    "entrenador": "entrenador1",
+    "hora": "16:00",
+    "equipo": "Leones",
+    "duracion": 90,
+    "instalacion": 1,
+    "asistencias": []
   }
 ]

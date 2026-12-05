@@ -1,36 +1,506 @@
 [
   {
-    "lineas": [{
-      "precioUnitario": 100000,
-      "producto": 1,
-      "cantidad": 1
-    }],
+    "lineas": [
+      {
+        "precioUnitario": 100000,
+        "producto": 1,
+        "cantidad": 1
+      }
+    ],
     "fecha": "2026-11-04T11:56:21.693061300",
     "tipo": "TIENDA",
     "comprador": "ana",
     "puntosRedimidos": 0
   },
   {
-    "lineas": [{
-      "precioUnitario": 100000,
-      "producto": 1,
-      "cantidad": 1
-    }],
+    "lineas": [
+      {
+        "precioUnitario": 100000,
+        "producto": 1,
+        "cantidad": 1
+      }
+    ],
     "fecha": "2026-10-30T11:56:21.697059400",
     "tipo": "TIENDA",
     "comprador": "beto",
     "puntosRedimidos": 0
   },
   {
-    "lineas": [{
-      "precioUnitario": 4000,
-      "producto": 3,
-      "cantidad": 1
-    }],
+    "lineas": [
+      {
+        "precioUnitario": 4000,
+        "producto": 3,
+        "cantidad": 1
+      }
+    ],
     "fecha": "2026-10-15T11:56:21.697059400",
     "tipo": "CAFETERIA",
     "comprador": "cami",
     "propina": 0.1,
     "puntosRedimidos": 0
+  },
+  {
+    "tipo": "CAFETERIA",
+    "fecha": "2026-10-12T10:20:00",
+    "comprador": "ana",
+    "puntosRedimidos": 0,
+    "propina": 0.1,
+    "lineas": [
+      {
+        "producto": 5,
+        "cantidad": 2,
+        "precioUnitario": 2500
+      },
+      {
+        "producto": 7,
+        "cantidad": 1,
+        "precioUnitario": 3000
+      }
+    ]
+  },
+  {
+    "tipo": "CAFETERIA",
+    "fecha": "2026-10-14T17:45:00",
+    "comprador": "cami",
+    "puntosRedimidos": 0,
+    "propina": 0.1,
+    "lineas": [
+      {
+        "producto": 3,
+        "cantidad": 2,
+        "precioUnitario": 4000
+      },
+      {
+        "producto": 8,
+        "cantidad": 1,
+        "precioUnitario": 5000
+      }
+    ]
+  },
+  {
+    "tipo": "TIENDA",
+    "fecha": "2026-10-17T12:05:00",
+    "comprador": "jugador1",
+    "puntosRedimidos": 0,
+    "lineas": [
+      {
+        "producto": 10,
+        "cantidad": 2,
+        "precioUnitario": 15000
+      }
+    ]
+  },
+  {
+    "tipo": "CAFETERIA",
+    "fecha": "2026-10-19T18:10:00",
+    "comprador": "beto",
+    "puntosRedimidos": 0,
+    "propina": 0.0,
+    "lineas": [
+      {
+        "producto": 4,
+        "cantidad": 1,
+        "precioUnitario": 7000
+      },
+      {
+        "producto": 7,
+        "cantidad": 2,
+        "precioUnitario": 3000
+      }
+    ]
+  },
+  {
+    "tipo": "CAFETERIA",
+    "fecha": "2026-10-22T09:30:00",
+    "comprador": "ana",
+    "puntosRedimidos": 0,
+    "propina": 0.1,
+    "lineas": [
+      {
+        "producto": 2,
+        "cantidad": 2,
+        "precioUnitario": 5000
+      },
+      {
+        "producto": 7,
+        "cantidad": 2,
+        "precioUnitario": 3000
+      }
+    ]
+  },
+  {
+    "tipo": "TIENDA",
+    "fecha": "2026-10-24T16:40:00",
+    "comprador": "cami",
+    "puntosRedimidos": 0,
+    "lineas": [
+      {
+        "producto": 9,
+        "cantidad": 1,
+        "precioUnitario": 40000
+      }
+    ]
+  },
+  {
+    "tipo": "CAFETERIA",
+    "fecha": "2026-10-26T19:00:00",
+    "comprador": "jugador2",
+    "puntosRedimidos": 0,
+    "propina": 0.1,
+    "lineas": [
+      {
+        "producto": 3,
+        "cantidad": 1,
+        "precioUnitario": 4000
+      },
+      {
+        "producto": 8,
+        "cantidad": 1,
+        "precioUnitario": 5000
+      }
+    ]
+  },
+  {
+    "tipo": "CAFETERIA",
+    "fecha": "2026-10-28T08:15:00",
+    "comprador": "beto",
+    "puntosRedimidos": 0,
+    "propina": 0.1,
+    "lineas": [
+      {
+        "producto": 2,
+        "cantidad": 1,
+        "precioUnitario": 5000
+      }
+    ]
+  },
+  {
+    "tipo": "TIENDA",
+    "fecha": "2026-10-30T15:00:00",
+    "comprador": "jugador3",
+    "puntosRedimidos": 0,
+    "lineas": [
+      {
+        "producto": 14,
+        "cantidad": 2,
+        "precioUnitario": 12000
+      },
+      {
+        "producto": 15,
+        "cantidad": 1,
+        "precioUnitario": 8000
+      }
+    ]
+  },
+  {
+    "tipo": "CAFETERIA",
+    "fecha": "2026-11-02T13:20:00",
+    "comprador": "jugador1",
+    "puntosRedimidos": 0,
+    "propina": 0.1,
+    "lineas": [
+      {
+        "producto": 5,
+        "cantidad": 3,
+        "precioUnitario": 2500
+      },
+      {
+        "producto": 6,
+        "cantidad": 2,
+        "precioUnitario": 3500
+      },
+      {
+        "producto": 8,
+        "cantidad": 2,
+        "precioUnitario": 5000
+      }
+    ]
+  },
+  {
+    "tipo": "TIENDA",
+    "fecha": "2026-11-04T17:10:00",
+    "comprador": "beto",
+    "puntosRedimidos": 0,
+    "lineas": [
+      {
+        "producto": 1,
+        "cantidad": 1,
+        "precioUnitario": 100000
+      },
+      {
+        "producto": 10,
+        "cantidad": 1,
+        "precioUnitario": 15000
+      }
+    ]
+  },
+  {
+    "tipo": "CAFETERIA",
+    "fecha": "2026-11-06T09:50:00",
+    "comprador": "ana",
+    "puntosRedimidos": 0,
+    "propina": 0.1,
+    "lineas": [
+      {
+        "producto": 2,
+        "cantidad": 2,
+        "precioUnitario": 5000
+      },
+      {
+        "producto": 8,
+        "cantidad": 2,
+        "precioUnitario": 5000
+      }
+    ]
+  },
+  {
+    "tipo": "TIENDA",
+    "fecha": "2026-11-09T11:30:00",
+    "comprador": "ana",
+    "puntosRedimidos": 0,
+    "lineas": [
+      {
+        "producto": 9,
+        "cantidad": 1,
+        "precioUnitario": 40000
+      },
+      {
+        "producto": 14,
+        "cantidad": 1,
+        "precioUnitario": 12000
+      }
+    ]
+  },
+  {
+    "tipo": "CAFETERIA",
+    "fecha": "2026-11-11T18:25:00",
+    "comprador": "cami",
+    "puntosRedimidos": 0,
+    "propina": 0.1,
+    "lineas": [
+      {
+        "producto": 4,
+        "cantidad": 2,
+        "precioUnitario": 7000
+      },
+      {
+        "producto": 7,
+        "cantidad": 3,
+        "precioUnitario": 3000
+      }
+    ]
+  },
+  {
+    "tipo": "CAFETERIA",
+    "fecha": "2026-11-13T07:55:00",
+    "comprador": "jugador4",
+    "puntosRedimidos": 0,
+    "propina": 0.0,
+    "lineas": [
+      {
+        "producto": 2,
+        "cantidad": 1,
+        "precioUnitario": 5000
+      },
+      {
+        "producto": 7,
+        "cantidad": 1,
+        "precioUnitario": 3000
+      }
+    ]
+  },
+  {
+    "tipo": "TIENDA",
+    "fecha": "2026-11-16T14:15:00",
+    "comprador": "jugador2",
+    "puntosRedimidos": 0,
+    "lineas": [
+      {
+        "producto": 10,
+        "cantidad": 3,
+        "precioUnitario": 15000
+      }
+    ]
+  },
+  {
+    "tipo": "CAFETERIA",
+    "fecha": "2026-11-18T12:40:00",
+    "comprador": "beto",
+    "puntosRedimidos": 0,
+    "propina": 0.1,
+    "lineas": [
+      {
+        "producto": 3,
+        "cantidad": 3,
+        "precioUnitario": 4000
+      },
+      {
+        "producto": 8,
+        "cantidad": 2,
+        "precioUnitario": 5000
+      }
+    ]
+  },
+  {
+    "tipo": "TIENDA",
+    "fecha": "2026-11-20T16:05:00",
+    "comprador": "jugador5",
+    "puntosRedimidos": 0,
+    "lineas": [
+      {
+        "producto": 9,
+        "cantidad": 1,
+        "precioUnitario": 40000
+      },
+      {
+        "producto": 15,
+        "cantidad": 2,
+        "precioUnitario": 8000
+      }
+    ]
+  },
+  {
+    "tipo": "CAFETERIA",
+    "fecha": "2026-11-23T10:10:00",
+    "comprador": "ana",
+    "puntosRedimidos": 0,
+    "propina": 0.1,
+    "lineas": [
+      {
+        "producto": 5,
+        "cantidad": 4,
+        "precioUnitario": 2500
+      },
+      {
+        "producto": 6,
+        "cantidad": 2,
+        "precioUnitario": 3500
+      }
+    ]
+  },
+  {
+    "tipo": "TIENDA",
+    "fecha": "2026-11-25T18:00:00",
+    "comprador": "cami",
+    "puntosRedimidos": 0,
+    "lineas": [
+      {
+        "producto": 1,
+        "cantidad": 1,
+        "precioUnitario": 100000
+      }
+    ]
+  },
+  {
+    "tipo": "CAFETERIA",
+    "fecha": "2026-11-27T19:20:00",
+    "comprador": "jugador1",
+    "puntosRedimidos": 0,
+    "propina": 0.1,
+    "lineas": [
+      {
+        "producto": 4,
+        "cantidad": 2,
+        "precioUnitario": 7000
+      },
+      {
+        "producto": 8,
+        "cantidad": 3,
+        "precioUnitario": 5000
+      }
+    ]
+  },
+  {
+    "tipo": "CAFETERIA",
+    "fecha": "2026-11-30T08:40:00",
+    "comprador": "jugador6",
+    "puntosRedimidos": 0,
+    "propina": 0.1,
+    "lineas": [
+      {
+        "producto": 2,
+        "cantidad": 2,
+        "precioUnitario": 5000
+      },
+      {
+        "producto": 7,
+        "cantidad": 2,
+        "precioUnitario": 3000
+      }
+    ]
+  },
+  {
+    "tipo": "TIENDA",
+    "fecha": "2026-12-01T13:00:00",
+    "comprador": "beto",
+    "puntosRedimidos": 0,
+    "lineas": [
+      {
+        "producto": 14,
+        "cantidad": 3,
+        "precioUnitario": 12000
+      },
+      {
+        "producto": 10,
+        "cantidad": 2,
+        "precioUnitario": 15000
+      }
+    ]
+  },
+  {
+    "tipo": "CAFETERIA",
+    "fecha": "2026-12-02T17:30:00",
+    "comprador": "ana",
+    "puntosRedimidos": 0,
+    "propina": 0.1,
+    "lineas": [
+      {
+        "producto": 3,
+        "cantidad": 2,
+        "precioUnitario": 4000
+      },
+      {
+        "producto": 6,
+        "cantidad": 1,
+        "precioUnitario": 3500
+      },
+      {
+        "producto": 8,
+        "cantidad": 1,
+        "precioUnitario": 5000
+      }
+    ]
+  },
+  {
+    "tipo": "TIENDA",
+    "fecha": "2026-12-03T10:45:00",
+    "comprador": "jugador3",
+    "puntosRedimidos": 0,
+    "lineas": [
+      {
+        "producto": 9,
+        "cantidad": 2,
+        "precioUnitario": 40000
+      }
+    ]
+  },
+  {
+    "tipo": "CAFETERIA",
+    "fecha": "2026-12-03T15:25:00",
+    "comprador": "cami",
+    "puntosRedimidos": 0,
+    "propina": 0.1,
+    "lineas": [
+      {
+        "producto": 5,
+        "cantidad": 2,
+        "precioUnitario": 2500
+      },
+      {
+        "producto": 7,
+        "cantidad": 2,
+        "precioUnitario": 3000
+      }
+    ]
   }
 ]

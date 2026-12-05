@@ -1,40 +1,48 @@
 [
   {
     "escenario": "Cancha Principal",
-    "fecha": "2026-11-24",
+    "fecha": "2026-10-17",
     "alineados": [
-      "jugador1",
       "jugador2",
       "jugador3",
       "jugador4",
       "jugador5",
       "jugador6",
-      "jugador7"
+      "jugador7",
+      "jugador8"
     ],
     "estadisticas": [
       {
         "tipo": "FUTBOL",
-        "amarillas": 0,
         "socio": "jugador5",
-        "rojas": 0,
-        "goles": 2,
-        "asistencias": 0
-      },
-      {
-        "tipo": "FUTBOL",
-        "amarillas": 1,
-        "socio": "jugador1",
-        "rojas": 0,
-        "goles": 0,
-        "asistencias": 0
-      },
-      {
-        "tipo": "FUTBOL",
+        "goles": 1,
+        "asistencias": 0,
         "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador6",
+        "goles": 1,
+        "asistencias": 0,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
         "socio": "jugador2",
-        "rojas": 0,
         "goles": 0,
-        "asistencias": 1
+        "asistencias": 1,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador3",
+        "goles": 0,
+        "asistencias": 1,
+        "amarillas": 1,
+        "rojas": 0
       }
     ],
     "tipo": "COMPETENCIA",
@@ -42,6 +50,373 @@
     "equipo": "Leones",
     "institucionRival": "Los Halcones",
     "marcador": "2-1",
+    "competencia": "Torneo de los Cerros"
+  },
+  {
+    "escenario": "Cancha Principal",
+    "fecha": "2026-10-24",
+    "alineados": [
+      "jugador1",
+      "jugador2",
+      "jugador3",
+      "jugador4",
+      "jugador5",
+      "jugador6",
+      "jugador7",
+      "jugador8"
+    ],
+    "estadisticas": [
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador3",
+        "goles": 0,
+        "asistencias": 0,
+        "amarillas": 1,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador4",
+        "goles": 0,
+        "asistencias": 0,
+        "amarillas": 1,
+        "rojas": 0
+      }
+    ],
+    "tipo": "COMPETENCIA",
+    "fase": "Jornada 2",
+    "equipo": "Leones",
+    "institucionRival": "Los Tigres",
+    "marcador": "0-0",
+    "competencia": "Torneo de los Cerros"
+  },
+  {
+    "escenario": "Cancha Principal",
+    "fecha": "2026-10-31",
+    "alineados": [
+      "jugador1",
+      "jugador2",
+      "jugador3",
+      "jugador5",
+      "jugador6",
+      "jugador7",
+      "jugador8"
+    ],
+    "estadisticas": [
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador5",
+        "goles": 2,
+        "asistencias": 0,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador7",
+        "goles": 1,
+        "asistencias": 0,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador6",
+        "goles": 0,
+        "asistencias": 1,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador2",
+        "goles": 0,
+        "asistencias": 1,
+        "amarillas": 0,
+        "rojas": 0
+      }
+    ],
+    "tipo": "COMPETENCIA",
+    "fase": "Jornada 3",
+    "equipo": "Leones",
+    "institucionRival": "Real Bogota",
+    "marcador": "3-1",
+    "competencia": "Torneo de los Cerros"
+  },
+  {
+    "escenario": "Cancha Principal",
+    "fecha": "2026-11-07",
+    "alineados": [
+      "jugador1",
+      "jugador2",
+      "jugador3",
+      "jugador4",
+      "jugador5",
+      "jugador6",
+      "jugador7",
+      "jugador8"
+    ],
+    "estadisticas": [
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador6",
+        "goles": 1,
+        "asistencias": 0,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador7",
+        "goles": 0,
+        "asistencias": 1,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador1",
+        "goles": 0,
+        "asistencias": 0,
+        "amarillas": 1,
+        "rojas": 0
+      }
+    ],
+    "tipo": "COMPETENCIA",
+    "fase": "Jornada 4",
+    "equipo": "Leones",
+    "institucionRival": "Atletico Sur",
+    "marcador": "1-2",
+    "competencia": "Torneo de los Cerros"
+  },
+  {
+    "escenario": "Cancha Principal",
+    "fecha": "2026-11-14",
+    "alineados": [
+      "jugador2",
+      "jugador3",
+      "jugador4",
+      "jugador5",
+      "jugador6",
+      "jugador7",
+      "jugador8"
+    ],
+    "estadisticas": [
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador5",
+        "goles": 1,
+        "asistencias": 0,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador6",
+        "goles": 1,
+        "asistencias": 0,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador7",
+        "goles": 1,
+        "asistencias": 0,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador8",
+        "goles": 1,
+        "asistencias": 0,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador2",
+        "goles": 0,
+        "asistencias": 2,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador4",
+        "goles": 0,
+        "asistencias": 1,
+        "amarillas": 0,
+        "rojas": 0
+      }
+    ],
+    "tipo": "COMPETENCIA",
+    "fase": "Jornada 5",
+    "equipo": "Leones",
+    "institucionRival": "Los Condores",
+    "marcador": "4-0",
+    "competencia": "Torneo de los Cerros"
+  },
+  {
+    "escenario": "Cancha Principal",
+    "fecha": "2026-11-21",
+    "alineados": [
+      "jugador1",
+      "jugador2",
+      "jugador3",
+      "jugador4",
+      "jugador5",
+      "jugador6",
+      "jugador7",
+      "jugador8"
+    ],
+    "estadisticas": [
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador5",
+        "goles": 1,
+        "asistencias": 0,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador4",
+        "goles": 1,
+        "asistencias": 0,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador8",
+        "goles": 0,
+        "asistencias": 1,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador3",
+        "goles": 0,
+        "asistencias": 0,
+        "amarillas": 0,
+        "rojas": 1
+      }
+    ],
+    "tipo": "COMPETENCIA",
+    "fase": "Jornada 6",
+    "equipo": "Leones",
+    "institucionRival": "Union Andina",
+    "marcador": "2-2",
+    "competencia": "Torneo de los Cerros"
+  },
+  {
+    "escenario": "Cancha Principal",
+    "fecha": "2026-11-28",
+    "alineados": [
+      "jugador1",
+      "jugador2",
+      "jugador4",
+      "jugador5",
+      "jugador6",
+      "jugador7",
+      "jugador8"
+    ],
+    "estadisticas": [
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador8",
+        "goles": 1,
+        "asistencias": 0,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador5",
+        "goles": 0,
+        "asistencias": 1,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador1",
+        "goles": 0,
+        "asistencias": 0,
+        "amarillas": 1,
+        "rojas": 0
+      }
+    ],
+    "tipo": "COMPETENCIA",
+    "fase": "Jornada 7",
+    "equipo": "Leones",
+    "institucionRival": "Deportivo Norte",
+    "marcador": "1-3",
+    "competencia": "Torneo de los Cerros"
+  },
+  {
+    "escenario": "Cancha Principal",
+    "fecha": "2026-12-02",
+    "alineados": [
+      "jugador1",
+      "jugador2",
+      "jugador3",
+      "jugador4",
+      "jugador5",
+      "jugador6",
+      "jugador7",
+      "jugador8"
+    ],
+    "estadisticas": [
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador5",
+        "goles": 1,
+        "asistencias": 0,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador6",
+        "goles": 1,
+        "asistencias": 0,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador2",
+        "goles": 1,
+        "asistencias": 0,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador7",
+        "goles": 0,
+        "asistencias": 1,
+        "amarillas": 0,
+        "rojas": 0
+      },
+      {
+        "tipo": "FUTBOL",
+        "socio": "jugador8",
+        "goles": 0,
+        "asistencias": 1,
+        "amarillas": 0,
+        "rojas": 0
+      }
+    ],
+    "tipo": "COMPETENCIA",
+    "fase": "Jornada 8",
+    "equipo": "Leones",
+    "institucionRival": "Los Pinos",
+    "marcador": "3-2",
     "competencia": "Torneo de los Cerros"
   },
   {
@@ -54,15 +429,173 @@
       "jugador4",
       "jugador5",
       "jugador6",
-      "jugador7"
+      "jugador7",
+      "jugador8"
     ],
     "estadisticas": [],
     "tipo": "COMPETENCIA",
-    "fase": "Jornada 2",
+    "fase": "Jornada 9",
     "equipo": "Leones",
     "institucionRival": "Los Tigres",
     "marcador": "",
     "competencia": "Torneo de los Cerros"
+  },
+  {
+    "fecha": "2026-11-03",
+    "alineados": [],
+    "estadisticas": [],
+    "tipo": "PRACTICA",
+    "modalidad": "Dobles",
+    "disciplina": "Padel",
+    "jugadores": [
+      "ana",
+      "jugador1",
+      "cami",
+      "beto"
+    ],
+    "marcador": "2-1"
+  },
+  {
+    "fecha": "2026-11-10",
+    "alineados": [],
+    "estadisticas": [],
+    "tipo": "PRACTICA",
+    "modalidad": "Dobles",
+    "disciplina": "Padel",
+    "jugadores": [
+      "ana",
+      "cami",
+      "beto",
+      "jugador1"
+    ],
+    "marcador": "0-2"
+  },
+  {
+    "fecha": "2026-11-17",
+    "alineados": [],
+    "estadisticas": [],
+    "tipo": "PRACTICA",
+    "modalidad": "Dobles",
+    "disciplina": "Padel",
+    "jugadores": [
+      "ana",
+      "beto",
+      "cami",
+      "jugador1"
+    ],
+    "marcador": "2-0"
+  },
+  {
+    "fecha": "2026-11-24",
+    "alineados": [],
+    "estadisticas": [],
+    "tipo": "PRACTICA",
+    "modalidad": "Dobles",
+    "disciplina": "Padel",
+    "jugadores": [
+      "ana",
+      "jugador1",
+      "beto",
+      "cami"
+    ],
+    "marcador": "1-1"
+  },
+  {
+    "fecha": "2026-12-01",
+    "alineados": [],
+    "estadisticas": [],
+    "tipo": "PRACTICA",
+    "modalidad": "Dobles",
+    "disciplina": "Padel",
+    "jugadores": [
+      "cami",
+      "jugador1",
+      "ana",
+      "beto"
+    ],
+    "marcador": "2-1"
+  },
+  {
+    "fecha": "2026-12-03",
+    "alineados": [],
+    "estadisticas": [],
+    "tipo": "PRACTICA",
+    "modalidad": "Dobles",
+    "disciplina": "Padel",
+    "jugadores": [
+      "ana",
+      "cami",
+      "jugador1",
+      "beto"
+    ],
+    "marcador": "2-0"
+  },
+  {
+    "fecha": "2026-12-10",
+    "alineados": [],
+    "estadisticas": [],
+    "tipo": "PRACTICA",
+    "modalidad": "Dobles",
+    "disciplina": "Padel",
+    "jugadores": [
+      "ana",
+      "jugador1",
+      "cami",
+      "beto"
+    ],
+    "marcador": ""
+  },
+  {
+    "fecha": "2026-11-05",
+    "alineados": [],
+    "estadisticas": [],
+    "tipo": "PRACTICA",
+    "modalidad": "Sencillos",
+    "disciplina": "Tenis de mesa",
+    "jugadores": [
+      "ana",
+      "jugador2"
+    ],
+    "marcador": "3-1"
+  },
+  {
+    "fecha": "2026-11-12",
+    "alineados": [],
+    "estadisticas": [],
+    "tipo": "PRACTICA",
+    "modalidad": "Sencillos",
+    "disciplina": "Tenis de mesa",
+    "jugadores": [
+      "cami",
+      "ana"
+    ],
+    "marcador": "3-2"
+  },
+  {
+    "fecha": "2026-11-19",
+    "alineados": [],
+    "estadisticas": [],
+    "tipo": "PRACTICA",
+    "modalidad": "Sencillos",
+    "disciplina": "Tenis de mesa",
+    "jugadores": [
+      "jugador2",
+      "cami"
+    ],
+    "marcador": "1-3"
+  },
+  {
+    "fecha": "2026-11-26",
+    "alineados": [],
+    "estadisticas": [],
+    "tipo": "PRACTICA",
+    "modalidad": "Sencillos",
+    "disciplina": "Tenis de mesa",
+    "jugadores": [
+      "ana",
+      "jugador2"
+    ],
+    "marcador": "3-0"
   },
   {
     "fecha": "2026-12-02",
@@ -70,12 +603,64 @@
     "estadisticas": [],
     "tipo": "PRACTICA",
     "modalidad": "Sencillos",
-    "disciplina": "Padel",
+    "disciplina": "Tenis de mesa",
     "jugadores": [
-      "ana"
+      "cami",
+      "jugador2"
     ],
-    "marcador": "",
-    "rival": "entrenador1"
+    "marcador": "3-1"
+  },
+  {
+    "fecha": "2026-11-08",
+    "alineados": [],
+    "estadisticas": [],
+    "tipo": "PRACTICA",
+    "modalidad": "Sencillos",
+    "disciplina": "Tenis",
+    "jugadores": [
+      "beto",
+      "jugador1"
+    ],
+    "marcador": "2-0"
+  },
+  {
+    "fecha": "2026-11-15",
+    "alineados": [],
+    "estadisticas": [],
+    "tipo": "PRACTICA",
+    "modalidad": "Sencillos",
+    "disciplina": "Tenis",
+    "jugadores": [
+      "jugador3",
+      "beto"
+    ],
+    "marcador": "1-2"
+  },
+  {
+    "fecha": "2026-11-22",
+    "alineados": [],
+    "estadisticas": [],
+    "tipo": "PRACTICA",
+    "modalidad": "Sencillos",
+    "disciplina": "Tenis",
+    "jugadores": [
+      "jugador1",
+      "jugador3"
+    ],
+    "marcador": "2-1"
+  },
+  {
+    "fecha": "2026-11-29",
+    "alineados": [],
+    "estadisticas": [],
+    "tipo": "PRACTICA",
+    "modalidad": "Sencillos",
+    "disciplina": "Tenis",
+    "jugadores": [
+      "beto",
+      "jugador1"
+    ],
+    "marcador": "0-2"
   },
   {
     "fecha": "2026-12-03",
@@ -83,11 +668,11 @@
     "estadisticas": [],
     "tipo": "PRACTICA",
     "modalidad": "Sencillos",
-    "disciplina": "Padel",
+    "disciplina": "Tenis",
     "jugadores": [
-      "cami"
+      "jugador3",
+      "jugador1"
     ],
-    "marcador": "",
-    "rival": "entrenador1"
+    "marcador": "2-1"
   }
 ]

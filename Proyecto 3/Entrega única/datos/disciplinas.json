@@ -31,10 +31,12 @@
             "fecha": "2026-12-01",
             "horaInicio": "09:00",
             "horaFin": "10:00",
-            "cantidadJugadores": 2,
-            "modalidad": "Sencillos",
+            "cantidadJugadores": 4,
+            "modalidad": "Dobles",
             "invitados": [
-              "cami"
+              "cami",
+              "beto",
+              "jugador1"
             ]
           },
           {
@@ -55,10 +57,12 @@
             "fecha": "2026-12-08",
             "horaInicio": "10:00",
             "horaFin": "11:00",
-            "cantidadJugadores": 2,
-            "modalidad": "Sencillos",
+            "cantidadJugadores": 4,
+            "modalidad": "Dobles",
             "invitados": [
-              "beto"
+              "beto",
+              "jugador2",
+              "jugador3"
             ]
           },
           {
