@@ -15,5 +15,6 @@ public class VentanaAdministrador extends VentanaBase {
 		agregarSeccion("Turnos", new PanelTurnosAdmin(club,administrador));
 		agregarSeccion("Inventario",new PanelInventarioAdmin(club,administrador));
 		agregarSeccion("Graficas", new PanelGraficas(club, administrador));
+		agregarSeccion("Equipos",new PanelEquiposAdmin(club,administrador));
 	}
 }
