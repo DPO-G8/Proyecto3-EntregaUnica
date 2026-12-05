@@ -1,0 +1,39 @@
+[
+  {
+    "estado": "PENDIENTE",
+    "empleado": "fisio1",
+    "producto": {
+      "precio": 3500,
+      "tipo": "SNACK",
+      "alergenos": [
+        "gluten"
+      ],
+      "id": 11,
+      "nombre": "Barra de cereal"
+    }
+  },
+  {
+    "estado": "PENDIENTE",
+    "empleado": "empleado1",
+    "producto": {
+      "precio": 20000,
+      "tipo": "ARTICULO",
+      "ubicacion": "Estante A",
+      "categoria": "Pelotas",
+      "id": 12,
+      "nombre": "Pelota de tenis",
+      "cantidadDisponible": 20
+    }
+  },
+  {
+    "estado": "PENDIENTE",
+    "empleado": "entrenador1",
+    "producto": {
+      "precio": 4500,
+      "tipo": "BEBIDA",
+      "caliente": false,
+      "id": 13,
+      "nombre": "Jugo de naranja"
+    }
+  }
+]

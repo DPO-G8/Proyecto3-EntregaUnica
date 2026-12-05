@@ -2,58 +2,94 @@
   {
     "minimoJugadores": 7,
     "nombre": "Futbol",
-    "equipos": [{
-      "cupoMaximo": 15,
-      "entrenador": "entrenador1",
-      "plantilla": [
-        {
-          "posicion": "Portero",
-          "socio": "jugador1",
-          "camiseta": 1
-        },
-        {
-          "posicion": "Defensa",
-          "socio": "jugador2",
-          "camiseta": 2
-        },
-        {
-          "posicion": "Defensa",
-          "socio": "jugador3",
-          "camiseta": 3
-        },
-        {
-          "posicion": "Defensa",
-          "socio": "jugador4",
-          "camiseta": 4
-        },
-        {
-          "posicion": "Delantero",
-          "socio": "jugador5",
-          "camiseta": 5
-        },
-        {
-          "posicion": "Delantero",
-          "socio": "jugador6",
-          "camiseta": 6
-        },
-        {
-          "posicion": "Delantero",
-          "socio": "jugador7",
-          "camiseta": 7
-        },
-        {
-          "posicion": "Delantero",
-          "socio": "jugador8",
-          "camiseta": 8
-        }
-      ],
-      "categoria": "Mayores",
-      "nombre": "Leones"
-    }]
+    "equipos": [
+      {
+        "cupoMaximo": 15,
+        "entrenador": "entrenador1",
+        "plantilla": [
+          {
+            "posicion": "Portero",
+            "socio": "jugador1",
+            "camiseta": 1
+          },
+          {
+            "posicion": "Defensa",
+            "socio": "jugador2",
+            "camiseta": 2
+          },
+          {
+            "posicion": "Defensa",
+            "socio": "jugador3",
+            "camiseta": 3
+          },
+          {
+            "posicion": "Defensa",
+            "socio": "jugador4",
+            "camiseta": 4
+          },
+          {
+            "posicion": "Delantero",
+            "socio": "jugador5",
+            "camiseta": 5
+          },
+          {
+            "posicion": "Delantero",
+            "socio": "jugador6",
+            "camiseta": 6
+          },
+          {
+            "posicion": "Delantero",
+            "socio": "jugador7",
+            "camiseta": 7
+          },
+          {
+            "posicion": "Delantero",
+            "socio": "jugador8",
+            "camiseta": 8
+          }
+        ],
+        "categoria": "Mayores",
+        "nombre": "Leones"
+      }
+    ]
   },
   {
     "minimoJugadores": 5,
     "nombre": "Baloncesto",
-    "equipos": []
+    "equipos": [
+      {
+        "cupoMaximo": 12,
+        "entrenador": "entrenador2",
+        "categoria": "Mayores",
+        "nombre": "Pumas",
+        "plantilla": [
+          {
+            "posicion": "Base",
+            "socio": "jugador9",
+            "camiseta": 4
+          },
+          {
+            "posicion": "Escolta",
+            "socio": "jugador10",
+            "camiseta": 5
+          },
+          {
+            "posicion": "Alero",
+            "socio": "jugador11",
+            "camiseta": 6
+          },
+          {
+            "posicion": "Ala-pivot",
+            "socio": "jugador12",
+            "camiseta": 7
+          },
+          {
+            "posicion": "Pivot",
+            "socio": "jugador13",
+            "camiseta": 8
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -80,5 +80,23 @@
     "id": 10,
     "nombre": "Medias",
     "cantidadDisponible": 30
+  },
+  {
+    "precio": 12000,
+    "tipo": "ARTICULO",
+    "ubicacion": "Estante A",
+    "categoria": "Pelotas",
+    "id": 14,
+    "nombre": "Pelota de padel",
+    "cantidadDisponible": 25
+  },
+  {
+    "precio": 8000,
+    "tipo": "ARTICULO",
+    "ubicacion": "Estante B",
+    "categoria": "Accesorios",
+    "id": 15,
+    "nombre": "Grip para raqueta",
+    "cantidadDisponible": 2
   }
 ]

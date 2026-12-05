@@ -3,55 +3,171 @@
     "maxInstalacionesSimultaneas": 2,
     "inscripciones": [
       {
-        "puntajeRanking": 1000,
+        "puntajeRanking": 1050,
         "socio": "ana",
         "nivel": "Principiante"
       },
       {
-        "puntajeRanking": 1000,
+        "puntajeRanking": 1230,
         "socio": "cami",
         "nivel": "Intermedio"
       },
       {
-        "puntajeRanking": 1000,
+        "puntajeRanking": 1410,
         "socio": "beto",
         "nivel": "Avanzado"
+      },
+      {
+        "puntajeRanking": 1120,
+        "socio": "jugador1",
+        "nivel": "Intermedio"
       }
     ],
-    "instalaciones": [{
-      "reservas": [],
-      "techada": false,
-      "id": 1,
-      "nombre": "Cancha Padel 1",
-      "capacidad": 4,
-      "tipoCancha": "Padel"
-    }],
+    "instalaciones": [
+      {
+        "reservas": [
+          {
+            "socio": "ana",
+            "fecha": "2026-12-01",
+            "horaInicio": "09:00",
+            "horaFin": "10:00",
+            "cantidadJugadores": 2,
+            "modalidad": "Sencillos",
+            "invitados": [
+              "cami"
+            ]
+          },
+          {
+            "socio": "beto",
+            "fecha": "2026-12-02",
+            "horaInicio": "18:00",
+            "horaFin": "19:30",
+            "cantidadJugadores": 4,
+            "modalidad": "Dobles",
+            "invitados": [
+              "ana",
+              "cami",
+              "jugador1"
+            ]
+          },
+          {
+            "socio": "ana",
+            "fecha": "2026-12-08",
+            "horaInicio": "10:00",
+            "horaFin": "11:00",
+            "cantidadJugadores": 2,
+            "modalidad": "Sencillos",
+            "invitados": [
+              "beto"
+            ]
+          },
+          {
+            "socio": "cami",
+            "fecha": "2026-12-09",
+            "horaInicio": "17:00",
+            "horaFin": "18:30",
+            "cantidadJugadores": 4,
+            "modalidad": "Dobles",
+            "invitados": [
+              "ana",
+              "beto",
+              "jugador2"
+            ]
+          }
+        ],
+        "techada": false,
+        "id": 1,
+        "nombre": "Cancha Padel 1",
+        "capacidad": 4,
+        "tipoCancha": "Padel"
+      }
+    ],
     "nombre": "Padel"
   },
   {
     "maxInstalacionesSimultaneas": 1,
-    "inscripciones": [],
-    "instalaciones": [{
-      "reservas": [],
-      "techada": true,
-      "id": 2,
-      "nombre": "Mesa 1",
-      "capacidad": 4,
-      "tipoCancha": "Mesa"
-    }],
+    "inscripciones": [
+      {
+        "puntajeRanking": 1300,
+        "socio": "ana",
+        "nivel": "Intermedio"
+      },
+      {
+        "puntajeRanking": 1000,
+        "socio": "jugador2",
+        "nivel": "Principiante"
+      },
+      {
+        "puntajeRanking": 1520,
+        "socio": "cami",
+        "nivel": "Avanzado"
+      }
+    ],
+    "instalaciones": [
+      {
+        "reservas": [
+          {
+            "socio": "jugador2",
+            "fecha": "2026-12-03",
+            "horaInicio": "15:00",
+            "horaFin": "16:00",
+            "cantidadJugadores": 2,
+            "modalidad": "Sencillos",
+            "invitados": [
+              "jugador3"
+            ]
+          }
+        ],
+        "techada": true,
+        "id": 2,
+        "nombre": "Mesa 1",
+        "capacidad": 4,
+        "tipoCancha": "Mesa"
+      }
+    ],
     "nombre": "Tenis de mesa"
   },
   {
     "maxInstalacionesSimultaneas": 2,
-    "inscripciones": [],
-    "instalaciones": [{
-      "reservas": [],
-      "techada": false,
-      "id": 3,
-      "nombre": "Cancha Tenis 1",
-      "capacidad": 4,
-      "tipoCancha": "Tenis"
-    }],
+    "inscripciones": [
+      {
+        "puntajeRanking": 1210,
+        "socio": "beto",
+        "nivel": "Intermedio"
+      },
+      {
+        "puntajeRanking": 1005,
+        "socio": "jugador1",
+        "nivel": "Principiante"
+      },
+      {
+        "puntajeRanking": 1360,
+        "socio": "jugador3",
+        "nivel": "Avanzado"
+      }
+    ],
+    "instalaciones": [
+      {
+        "reservas": [
+          {
+            "socio": "beto",
+            "fecha": "2026-12-07",
+            "horaInicio": "08:00",
+            "horaFin": "09:00",
+            "cantidadJugadores": 2,
+            "modalidad": "Sencillos",
+            "invitados": [
+              "cami"
+            ]
+          }
+        ],
+        "techada": false,
+        "id": 3,
+        "nombre": "Cancha Tenis 1",
+        "capacidad": 4,
+        "tipoCancha": "Tenis"
+      }
+    ],
     "nombre": "Tenis"
   }
 ]

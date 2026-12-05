@@ -11,19 +11,55 @@
     "empleado": "entrenador1",
     "dia": "Viernes",
     "horaInicio": "09:00",
-    "solicitudes": []
+    "solicitudes": [
+      {
+        "horaFin": "11:00",
+        "fecha": "2026-12-11",
+        "estado": "PENDIENTE",
+        "horaInicio": "10:00"
+      }
+    ]
   },
   {
     "horaFin": "12:00",
     "empleado": "entrenador2",
     "dia": "Lunes",
     "horaInicio": "08:00",
-    "solicitudes": []
+    "solicitudes": [
+      {
+        "horaFin": "13:00",
+        "fecha": "2026-12-14",
+        "estado": "PENDIENTE",
+        "horaInicio": "09:00"
+      }
+    ]
   },
   {
     "horaFin": "12:00",
     "empleado": "empleado1",
     "dia": "Martes",
+    "horaInicio": "08:00",
+    "solicitudes": [
+      {
+        "horaFin": "13:00",
+        "fecha": "2026-12-02",
+        "estado": "RECHAZADA",
+        "resueltaPor": "admin",
+        "horaInicio": "09:00"
+      }
+    ]
+  },
+  {
+    "horaFin": "18:00",
+    "empleado": "fisio1",
+    "dia": "Miercoles",
+    "horaInicio": "14:00",
+    "solicitudes": []
+  },
+  {
+    "horaFin": "12:00",
+    "empleado": "entrenador3",
+    "dia": "Lunes",
     "horaInicio": "08:00",
     "solicitudes": []
   }

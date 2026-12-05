@@ -116,5 +116,47 @@
     "login": "jugador8",
     "puntos": 0,
     "edad": 22
+  },
+  {
+    "password": "1",
+    "tipo": "SOCIO",
+    "login": "jugador9",
+    "puntos": 0,
+    "edad": 22
+  },
+  {
+    "password": "1",
+    "tipo": "SOCIO",
+    "login": "jugador10",
+    "puntos": 0,
+    "edad": 22
+  },
+  {
+    "password": "1",
+    "tipo": "SOCIO",
+    "login": "jugador11",
+    "puntos": 0,
+    "edad": 22
+  },
+  {
+    "password": "1",
+    "tipo": "SOCIO",
+    "login": "jugador12",
+    "puntos": 0,
+    "edad": 22
+  },
+  {
+    "password": "1",
+    "tipo": "SOCIO",
+    "login": "jugador13",
+    "puntos": 0,
+    "edad": 22
+  },
+  {
+    "password": "1",
+    "tipo": "SOCIO",
+    "login": "jugador14",
+    "puntos": 0,
+    "edad": 22
   }
 ]
